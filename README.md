@@ -1,6 +1,6 @@
 # Jobs opened in the last 24 hours
 
-Updated **Nov 28, 2026, 20:42 UTC**. 11 roles that 64 companies first published on their own job boards (Greenhouse, Lever, Ashby) in the 24 hours before this update. Newest first.
+Updated **Nov 29, 2026, 21:07 UTC**. 3 roles that 64 companies first published on their own job boards (Greenhouse, Lever, Ashby) in the 24 hours before this update. Newest first.
 
 These come straight from each company's public board, often before the role shows up on LinkedIn or Indeed. The list refreshes every day. Star the repo to keep it handy.
 
@@ -12,21 +12,13 @@ Picked by job title, so some roles land in the wrong place.
 
 None in the last 24 hours.
 
-## All roles (11)
+## All roles (3)
 
 | Company | Role | Location | Opened (UTC) |
 |---|---|---|---|
-| Elastic | [Senior Software Engineer - Serverless - Platform Control Plane](https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011&utm_source=earlyapply) | Greece | Nov 28, 19:29 |
-| Elastic | [Senior Software Engineer - Serverless - Platform Control Plane](https://jobs.elastic.co/jobs?gh_jid=8423010&gh_jid=8423010&utm_source=earlyapply) | Portugal | Nov 28, 19:29 |
-| Elastic | [Senior Software Engineer - Serverless - Platform Control Plane](https://jobs.elastic.co/jobs?gh_jid=8423009&gh_jid=8423009&utm_source=earlyapply) | Spain | Nov 28, 19:29 |
-| Elastic | [Senior Software Engineer - Serverless - Platform Control Plane](https://jobs.elastic.co/jobs?gh_jid=8423008&gh_jid=8423008&utm_source=earlyapply) | Ireland | Nov 28, 19:29 |
-| Elastic | [Senior Software Engineer - Serverless - Platform Control Plane](https://jobs.elastic.co/jobs?gh_jid=8274558&gh_jid=8274558&utm_source=earlyapply) | United Kingdom | Nov 28, 19:29 |
-| Elastic | [Senior Software Engineer - Serverless - Platform Control Plane](https://jobs.elastic.co/jobs?gh_jid=8274523&gh_jid=8274523&utm_source=earlyapply) | United States | Nov 28, 16:51 |
-| Elastic | [Senior Software Developer - Serverless - Platform Control Plane](https://jobs.elastic.co/jobs?gh_jid=8422866&gh_jid=8422866&utm_source=earlyapply) | Canada | Nov 28, 16:51 |
-| ElevenLabs | [B2B Marketing - France](https://jobs.ashbyhq.com/ElevenLabs/ec95ed66-4bf5-4821-bc69-96e0b1b54c16?utm_source=earlyapply) | France | Nov 28, 10:30 |
-| Datadog | [Strategic Account Executive](https://careers.datadoghq.com/detail/8421876/?gh_jid=8421876&utm_source=earlyapply) | Tokyo, Japan | Nov 28, 04:18 |
-| GitLab | [Data Scientist, Enterprise Analytics](https://job-boards.greenhouse.io/gitlab/jobs/8963786002?utm_source=earlyapply) | Remote, United Kingdom | Nov 27, 23:05 |
-| Stripe | [Software Engineer](https://stripe.com/jobs/search?gh_jid=8421452&utm_source=earlyapply) | South San Francisco, CA | Nov 27, 20:56 |
+| Cohere | [Government Affairs Lead – Germany (Berlin‑Based)](https://jobs.ashbyhq.com/cohere/1f084b11-4176-487b-ad1a-6c9e5c258f3f?utm_source=earlyapply) | Berlin | Nov 29, 17:59 |
+| OpenAI | [Creative Director, Digital Platforms](https://jobs.ashbyhq.com/openai/9d54a8e7-295c-4827-b1f4-aaeb5abb5476?utm_source=earlyapply) | New York City | Nov 29, 17:22 |
+| Coinbase | [Senior Product Designer](https://www.coinbase.com/careers/positions/8407169?gh_jid=8407169&utm_source=earlyapply) | Remote - USA | Nov 28, 23:52 |
 
 ## How this list is made
 

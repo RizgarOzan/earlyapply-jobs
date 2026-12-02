@@ -1,226 +1,230 @@
 # Jobs opened in the last 24 hours
 
-Updated **Dec 01, 2026, 03:31 UTC**. 198 roles that 63 companies first published on their own job boards (Greenhouse, Lever, Ashby) in the 24 hours before this update. Newest first.
+Updated **Dec 02, 2026, 11:32 UTC**. 204 roles that 63 companies first published on their own job boards (Greenhouse, Lever, Ashby) in the 24 hours before this update. Newest first.
 
 These come straight from each company's public board, often before the role shows up on LinkedIn or Indeed. The list refreshes every day. Star the repo to keep it handy.
 
 Want it filtered to your role, level and where you can work? **[Join the Earlyapply waitlist](https://rizgarozan.github.io/waitlists/earlyapply/?r=github)**. Earlyapply never applies for you.
 
-## Entry-level, new grad and internships (6)
+## Entry-level, new grad and internships (4)
 
 Picked by job title, so some roles land in the wrong place.
 
 | Company | Role | Location | Opened (UTC) |
 |---|---|---|---|
-| Snowflake | [Sales Development Representative Intern (Summer 2027, Menlo Park)](https://jobs.ashbyhq.com/snowflake/238cc719-39fe-4dc6-91b1-0f086c9736af?utm_source=earlyapply) | US-CA-Menlo Park | Nov 30, 21:57 |
-| Snowflake | [Sales Development Representative Intern (Summer 2027, Atlanta)](https://jobs.ashbyhq.com/snowflake/5aabf6e6-22e2-43c3-89f7-b3202e2d655b?utm_source=earlyapply) | US-GA-Atlanta | Nov 30, 21:57 |
-| Snowflake | [Sales Development Intern (Summer 2027, Denver)](https://jobs.ashbyhq.com/snowflake/cb223c52-94cb-49b4-bb7d-bbf60200c751?utm_source=earlyapply) | US-CO-Denver | Nov 30, 21:54 |
-| Gusto | [Software Engineer Internship (Summer 2027)](https://job-boards.greenhouse.io/gusto/jobs/8415853?utm_source=earlyapply) | New York, NY - Hybrid; San Francisco, CA - Hybrid | Nov 30, 18:17 |
-| Datadog | [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916&utm_source=earlyapply) | New York, New York, USA | Nov 30, 15:23 |
-| Raisin | [Intern Bank Intelligence (m/f/d)](https://job-boards.eu.greenhouse.io/raisin/jobs/5054820101?utm_source=earlyapply) | Berlin, Berlin, Germany | Nov 30, 15:11 |
+| Airbnb | [Legal Intern, Privacy](https://careers.airbnb.com/positions/8431495?gh_jid=8431495&utm_source=earlyapply) | United States | Dec 02, 01:26 |
+| Hootsuite | [Co-op/Intern, Product Management - Winter 2027](https://job-boards.greenhouse.io/hootsuite/jobs/8435156?utm_source=earlyapply) | London | Dec 01, 21:13 |
+| Robinhood | [Financial Analyst Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220&utm_source=earlyapply) | New York, NY | Dec 01, 17:30 |
+| Airbnb | [Legal Intern, General Counsel](https://careers.airbnb.com/positions/8431597?gh_jid=8431597&utm_source=earlyapply) | United States | Dec 01, 17:12 |
 
-## All roles (198)
+## All roles (204)
 
 | Company | Role | Location | Opened (UTC) |
 |---|---|---|---|
-| Zscaler | [Account Executive - Public Sector](https://job-boards.greenhouse.io/zscaler/jobs/5311359007?utm_source=earlyapply) | Tokyo, JPN | Dec 01, 03:27 |
-| Zscaler | [Staff DevOps Engineer - Platform Engineering (AI Security)](https://job-boards.greenhouse.io/zscaler/jobs/5298629007?utm_source=earlyapply) | Remote - USA; Santa Clara, California, USA | Dec 01, 03:24 |
-| Dropbox | [Product Designer](https://jobs.dropbox.com/listing/8404841?gh_jid=8404841&utm_source=earlyapply) | Remote - Canada: Select locations | Dec 01, 03:05 |
-| Dropbox | [Product Designer](https://jobs.dropbox.com/listing/8404838?gh_jid=8404838&utm_source=earlyapply) | Remote - US: Select locations | Dec 01, 03:05 |
-| Stripe | [Payment Advisory Partnerships Lead, Americas](https://stripe.com/jobs/search?gh_jid=8386606&utm_source=earlyapply) | San Francisco; New York City; Chicago; Seattle | Dec 01, 02:11 |
-| Databricks | [Sr. Payroll Analyst](https://databricks.com/company/careers/open-positions/job?gh_jid=8922732002&utm_source=earlyapply) | Remote - California; Remote - New York; Remote - Texas; San Francisco, California | Dec 01, 01:49 |
-| Plaid | [Technical Sourcer - Data Science/Machine Learning](https://jobs.ashbyhq.com/plaid/a4957047-cdb0-4cfc-86f4-635c8bfcf764?utm_source=earlyapply) | Remote United States | Dec 01, 01:40 |
-| Zscaler | [Product Marketing Manager -ZPA](https://job-boards.greenhouse.io/zscaler/jobs/5304061007?utm_source=earlyapply) | Santa Clara, California, USA | Dec 01, 01:40 |
-| Lyft | [Counsel, Corporate M&A](https://app.careerpuck.com/job-board/lyft/job/8966035002?gh_jid=8966035002&utm_source=earlyapply) | Dallas, TX; Houston, TX | Dec 01, 01:38 |
-| Lyft | [Counsel, Corporate M&A](https://app.careerpuck.com/job-board/lyft/job/8966023002?gh_jid=8966023002&utm_source=earlyapply) | Philadelphia, PA | Dec 01, 01:38 |
-| Lyft | [Counsel, Corporate M&A](https://app.careerpuck.com/job-board/lyft/job/8965928002?gh_jid=8965928002&utm_source=earlyapply) | Nashville, TN | Dec 01, 01:38 |
-| Zscaler | [Product Marketing Manager - ThreatLabz](https://job-boards.greenhouse.io/zscaler/jobs/5304063007?utm_source=earlyapply) | Santa Clara, California, USA | Dec 01, 01:38 |
-| Lyft | [Associate Counsel, Corporate](https://app.careerpuck.com/job-board/lyft/job/8966062002?gh_jid=8966062002&utm_source=earlyapply) | Dallas, TX; Houston, TX | Dec 01, 01:34 |
-| Lyft | [Associate Counsel, Corporate](https://app.careerpuck.com/job-board/lyft/job/8966058002?gh_jid=8966058002&utm_source=earlyapply) | Philadelphia, PA | Dec 01, 01:34 |
-| Lyft | [Associate Counsel, Corporate](https://app.careerpuck.com/job-board/lyft/job/8965930002?gh_jid=8965930002&utm_source=earlyapply) | Nashville, TN | Dec 01, 01:33 |
-| OpenAI | [Head of Global Workplace Operations](https://jobs.ashbyhq.com/openai/3c8466fa-116d-4b1b-b088-38e6b12aa80e?utm_source=earlyapply) | San Francisco | Dec 01, 01:33 |
-| Okta | [Senior Technical Writer](https://www.okta.com/company/careers/opportunity/8359848?gh_jid=8359848&utm_source=earlyapply) | Toronto, ON, Canada | Dec 01, 01:29 |
-| Datadog | [Mid Market Account Executive - Thai Market](https://careers.datadoghq.com/detail/8414181/?gh_jid=8414181&utm_source=earlyapply) | Singapore, Singapore | Dec 01, 01:26 |
-| Anthropic | [Business Development Representative](https://job-boards.greenhouse.io/anthropic/jobs/5496157008?utm_source=earlyapply) | Tokyo, Japan | Dec 01, 01:16 |
-| Lyft | [Senior Director, Infrastructure Engineering](https://app.careerpuck.com/job-board/lyft/job/8957800002?gh_jid=8957800002&utm_source=earlyapply) | Toronto, Canada | Dec 01, 01:09 |
-| OpenAI | [Threat Operations Specialist](https://jobs.ashbyhq.com/openai/bb1f0e3f-71fa-4697-ae52-93dfc4713de6?utm_source=earlyapply) | San Francisco | Dec 01, 01:04 |
-| OpenAI | [Violence Risk & Prevention Specialist](https://jobs.ashbyhq.com/openai/691b5603-a76c-4c74-8abc-9a02aeb7707e?utm_source=earlyapply) | San Francisco | Dec 01, 01:04 |
-| Cohere | [Customer Success Manager (Banking)](https://jobs.ashbyhq.com/cohere/5e266221-fe38-47c8-a239-ba173774143a?utm_source=earlyapply) | Toronto | Dec 01, 01:02 |
-| Anthropic | [Onboarding Operations Coordinator](https://job-boards.greenhouse.io/anthropic/jobs/5443897008?utm_source=earlyapply) | San Francisco, CA / New York City, NY | Dec 01, 00:44 |
-| Okta | [Senior Software Engineer](https://www.okta.com/company/careers/opportunity/8359949?gh_jid=8359949&utm_source=earlyapply) | San Francisco, CA, United States | Dec 01, 00:43 |
-| Snowflake | [Engineering Manager - Data Lake](https://jobs.ashbyhq.com/snowflake/edb1a553-a554-4eac-9938-f4ec96d0f3f0?utm_source=earlyapply) | US-WA-Bellevue | Dec 01, 00:41 |
-| Geotab | [Senior Segment Solutions Engineer](https://job-boards.greenhouse.io/geotab/jobs/5454222008?utm_source=earlyapply) | Atlanta, Georgia - USA; Detroit, Michigan - USA; Las Vegas, Nevada - USA | Dec 01, 00:23 |
-| Geotab | [Senior Segment Solutions Engineer](https://job-boards.greenhouse.io/geotab/jobs/5454220008?utm_source=earlyapply) | Oakville, Ontario - Canada | Dec 01, 00:23 |
-| Roblox | [Workforce Manager - Trust & Safety Operations](https://careers.roblox.com/jobs/8394799?gh_jid=8394799&utm_source=earlyapply) | San Mateo, CA, United States | Dec 01, 00:18 |
-| ElevenLabs | [Account Executive - Enterprise - Media and Entertainment](https://jobs.ashbyhq.com/ElevenLabs/6de4d812-1c2e-4e3e-942a-54d20e5f6cc6?utm_source=earlyapply) | United States | Dec 01, 00:17 |
-| OpenAI | [Researcher, Safety Training Evals](https://jobs.ashbyhq.com/openai/99d92063-fe22-45ba-a5a1-1cca05b9ab88?utm_source=earlyapply) | San Francisco | Dec 01, 00:11 |
-| Snowflake | [Senior Manager, Solution Engineering, Korea](https://jobs.ashbyhq.com/snowflake/351a3f36-1d15-415d-8ccf-b006ed99f223?utm_source=earlyapply) | KR-Seoul | Dec 01, 00:03 |
-| ElevenLabs | [Public Sector Partnerships - Australia](https://jobs.ashbyhq.com/ElevenLabs/445bbe06-55ea-4bce-ac3c-2f4b85841872?utm_source=earlyapply) | Australia | Nov 30, 23:59 |
-| Brex | [Staff Design Engineer, Design Infrastructure](https://www.brex.com/careers/8966312002?gh_jid=8966312002&utm_source=earlyapply) | Seattle, Washington, United States | Nov 30, 23:56 |
-| Brex | [Staff Design Engineer, Design Infrastructure](https://www.brex.com/careers/8966308002?gh_jid=8966308002&utm_source=earlyapply) | New York, New York, United States | Nov 30, 23:56 |
-| Brex | [Staff Design Engineer, Design Infrastructure](https://www.brex.com/careers/8965883002?gh_jid=8965883002&utm_source=earlyapply) | San Francisco, California, United States | Nov 30, 23:56 |
-| Zscaler | [Sr. Staff Software Development Engineer](https://job-boards.greenhouse.io/zscaler/jobs/5283503007?utm_source=earlyapply) | USA - Update Location | Nov 30, 23:53 |
-| OpenAI | [B2B Partnerships Lead, Business Development](https://jobs.ashbyhq.com/openai/c717b98e-5394-4ad1-ae3f-e036717ad9b5?utm_source=earlyapply) | San Francisco | Nov 30, 23:45 |
-| OpenAI | [B2B Partnerships Lead, Partner Growth](https://jobs.ashbyhq.com/openai/6e9ac42a-c42a-46e0-98fe-ba00c9cb5455?utm_source=earlyapply) | New York City | Nov 30, 23:44 |
-| Stripe | [Analytics Engineer](https://stripe.com/jobs/search?gh_jid=8430938&utm_source=earlyapply) | New York or San Francisco | Nov 30, 23:42 |
-| Replit | [Director of Strategic Finance](https://jobs.ashbyhq.com/replit/a99c17cf-656d-4f5c-a60f-35865a9999f5?utm_source=earlyapply) | Foster City, CA | Nov 30, 23:40 |
-| Anthropic | [IT Support Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5487287008?utm_source=earlyapply) | Sydney, Australia | Nov 30, 23:35 |
-| Roblox | [Senior Product Support Manager, Communication Safety](https://careers.roblox.com/jobs/8411922?gh_jid=8411922&utm_source=earlyapply) | San Mateo, CA, United States | Nov 30, 23:10 |
-| Roblox | [Product Support Manager, Red Team](https://careers.roblox.com/jobs/8411929?gh_jid=8411929&utm_source=earlyapply) | San Mateo, CA, United States | Nov 30, 23:09 |
-| SoFi | [Staff Internal Auditor](https://sofi.com/careers/job/8220063003?gh_jid=8220063003&utm_source=earlyapply) | CA - San Francisco; NY - New York City | Nov 30, 22:47 |
-| Coinbase | [Staff Product Manager, Social Support](https://www.coinbase.com/careers/positions/8031207?gh_jid=8031207&utm_source=earlyapply) | Remote - USA | Nov 30, 22:40 |
-| Cloudflare | [Senior Startups Growth Account Executive (SF)](https://boards.greenhouse.io/cloudflare/jobs/8430150?gh_jid=8430150&utm_source=earlyapply) | Hybrid | Nov 30, 22:39 |
-| Cloudflare | [Senior Digital Native Named Account Executive (Chicago)](https://boards.greenhouse.io/cloudflare/jobs/8430182?gh_jid=8430182&utm_source=earlyapply) | Distributed | Nov 30, 22:38 |
-| Cloudflare | [Business Development Representative](https://boards.greenhouse.io/cloudflare/jobs/8415455?gh_jid=8415455&utm_source=earlyapply) | Hybrid | Nov 30, 22:36 |
-| Robinhood | [Crypto Operations Specialist](https://boards.greenhouse.io/robinhood/jobs/8417407?t=gh_src=&gh_jid=8417407&utm_source=earlyapply) | Menlo Park, CA; New York, NY | Nov 30, 22:23 |
-| Databricks | [Named Core Account Executive-Automotive](https://databricks.com/company/careers/open-positions/job?gh_jid=8899912002&utm_source=earlyapply) | Atlanta, Georgia; Detroit, Michigan | Nov 30, 22:18 |
-| Snowflake | [Sales Development Representative Intern (Summer 2027, Menlo Park)](https://jobs.ashbyhq.com/snowflake/238cc719-39fe-4dc6-91b1-0f086c9736af?utm_source=earlyapply) | US-CA-Menlo Park | Nov 30, 21:57 |
-| Snowflake | [Sales Development Representative Intern (Summer 2027, Atlanta)](https://jobs.ashbyhq.com/snowflake/5aabf6e6-22e2-43c3-89f7-b3202e2d655b?utm_source=earlyapply) | US-GA-Atlanta | Nov 30, 21:57 |
-| Snowflake | [Sales Development Intern (Summer 2027, Denver)](https://jobs.ashbyhq.com/snowflake/cb223c52-94cb-49b4-bb7d-bbf60200c751?utm_source=earlyapply) | US-CO-Denver | Nov 30, 21:54 |
-| Toast | [Territory Account Executive , SMB - Ocean City/Annapolis, MD](https://careers.toasttab.com/jobs?gh_jid=8429929&utm_source=earlyapply) | Ocean City, MD | Nov 30, 21:53 |
-| Lyft | [Policy Manager, Citi Bike](https://app.careerpuck.com/job-board/lyft/job/8965937002?gh_jid=8965937002&utm_source=earlyapply) | New York, NY | Nov 30, 21:49 |
-| Toast | [Bilingual Strategic Cuisines Account Executive (Spanish) - Sacramento, CA](https://careers.toasttab.com/jobs?gh_jid=8431257&utm_source=earlyapply) | Sacramento, CA | Nov 30, 21:48 |
-| Snowflake | [Enterprise Account Executive, Public Sector](https://jobs.ashbyhq.com/snowflake/ccea5bd4-d2e4-4bf1-86ec-aa226b222448?utm_source=earlyapply) | AU-Sydney | Nov 30, 21:47 |
-| Zapier | [Sr. Manager, Analytics & Strategy](https://jobs.ashbyhq.com/zapier/7dd68291-3696-4fd0-a5d0-24ab73d22fff?utm_source=earlyapply) | NAMER | Nov 30, 21:37 |
-| OpenAI | [Client Partner, Ads Solutions - Japan](https://jobs.ashbyhq.com/openai/6acf26c2-3d22-42a4-8e32-f39a958673d7?utm_source=earlyapply) | Tokyo, Japan | Nov 30, 21:29 |
-| Cloudflare | [Senior Startups Growth Account Executive (NYC)](https://boards.greenhouse.io/cloudflare/jobs/8430128?gh_jid=8430128&utm_source=earlyapply) | Distributed | Nov 30, 21:29 |
-| Stripe | [Partner Development Manager, Global Networks](https://stripe.com/jobs/search?gh_jid=8415849&utm_source=earlyapply) | US-Remote; US- Chicago; US-Atlanta; US-Seattle; Canada-Toronto; Canada-Remote | Nov 30, 21:28 |
-| Toast | [Bilingual Strategic Cuisines Account Executive (Spanish)](https://careers.toasttab.com/jobs?gh_jid=8431196&utm_source=earlyapply) | Harlingen, TX | Nov 30, 21:28 |
-| Toast | [Bilingual Strategic Cuisines Account Executive (Spanish) - Brownsville, TX](https://careers.toasttab.com/jobs?gh_jid=8431194&utm_source=earlyapply) | Brownsville, TX | Nov 30, 21:28 |
-| Replit | [Account Executive (Japan)](https://jobs.ashbyhq.com/replit/57e21e51-3724-45d1-ba8b-2dd0be3b80eb?utm_source=earlyapply) | Hybrid - Japan | Nov 30, 21:22 |
-| Anthropic | [Engineering Manager, Engineering Trust](https://job-boards.greenhouse.io/anthropic/jobs/5492812008?utm_source=earlyapply) | San Francisco, CA / New York City, NY | Nov 30, 21:19 |
-| Toast | [Senior Principal Analyst, Care Analytics](https://careers.toasttab.com/jobs?gh_jid=8381043&utm_source=earlyapply) | Boston, MA | Nov 30, 21:00 |
-| Pinterest | [Staff Product Manager, Privacy](https://www.pinterestcareers.com/jobs/?gh_jid=8357828&utm_source=earlyapply) | San Francisco, CA, US; Seattle, WA, US; Remote, US | Nov 30, 20:57 |
-| Hootsuite | [Customer Support Enablement Strategist](https://job-boards.greenhouse.io/hootsuite/jobs/8430817?utm_source=earlyapply) | Mexico City | Nov 30, 20:56 |
-| Spotify | [Senior Machine Learning Engineer, Personalization](https://jobs.lever.co/spotify/e06c4730-59e6-42d0-997c-1c51d863d33b?utm_source=earlyapply) | New York, NY | Nov 30, 20:51 |
-| Reddit | [Engineering Manager, Brand Safety & Verification](https://job-boards.greenhouse.io/reddit/jobs/8329520?utm_source=earlyapply) | Remote - United States | Nov 30, 20:43 |
-| Notion | [General Manager, UKI](https://jobs.ashbyhq.com/notion/d7679f6b-c58b-40e6-8a0c-18f47808f7e7?utm_source=earlyapply) | London, United Kingdom | Nov 30, 20:42 |
-| Brex | [Support Specialist](https://www.brex.com/careers/8966011002?gh_jid=8966011002&utm_source=earlyapply) | Salt Lake City, Utah, United States | Nov 30, 20:37 |
-| Reddit | [Senior Manager, Revenue Strategy & Operations](https://job-boards.greenhouse.io/reddit/jobs/8417622?utm_source=earlyapply) | New York City, NY | Nov 30, 20:32 |
-| Chime | [Tech Lead Manager, Growth](https://boards.greenhouse.io/chime/jobs/8788316002?gh_jid=8788316002&utm_source=earlyapply) | San Francisco, CA, USA | Nov 30, 20:30 |
-| GitLab | [New Business Account Executive - DoW](https://job-boards.greenhouse.io/gitlab/jobs/8950024002?utm_source=earlyapply) | Remote, United States | Nov 30, 20:23 |
-| Twilio | [Strategic Account Executive](https://job-boards.greenhouse.io/twilio/jobs/8411656?utm_source=earlyapply) | Remote - US | Nov 30, 20:22 |
-| Brex | [Support Specialist](https://www.brex.com/careers/8964227002?gh_jid=8964227002&utm_source=earlyapply) | Vancouver, British Columbia, Canada | Nov 30, 20:18 |
-| Affirm | [Client Success Specialist II](https://job-boards.greenhouse.io/affirm/jobs/8219412003?utm_source=earlyapply) | Remote US | Nov 30, 20:15 |
-| ElevenLabs | [Billing Operations Manager](https://jobs.ashbyhq.com/ElevenLabs/a2910e63-1dcc-4da2-a8ee-bc2a044e4613?utm_source=earlyapply) | London | Nov 30, 20:13 |
-| Notion | [Manager, Mid-Market Solutions Consultants](https://jobs.ashbyhq.com/notion/7d6d4e82-2b5f-4501-aeb4-e208e76a9ffd?utm_source=earlyapply) | New York, New York | Nov 30, 20:05 |
-| Notion | [Field Experience & Workflows Enablement Manager](https://jobs.ashbyhq.com/notion/6652bc71-72fc-4ad0-80d2-b3391ea98072?utm_source=earlyapply) | San Francisco, California | Nov 30, 19:58 |
-| Notion | [Manager, Commercial Solutions Consultants](https://jobs.ashbyhq.com/notion/c2492e50-496c-41b1-8b41-77100f826c26?utm_source=earlyapply) | San Francisco, California | Nov 30, 19:57 |
-| Zscaler | [Partner Strategy Analyst](https://job-boards.greenhouse.io/zscaler/jobs/5283501007?utm_source=earlyapply) | Remote - Massachusetts, USA; Remote - USA | Nov 30, 19:53 |
-| ElevenLabs | [Account Executive - Enterprise - Financial Services](https://jobs.ashbyhq.com/ElevenLabs/98f8ca46-95d1-40ad-8b41-f6d9c6860840?utm_source=earlyapply) | Remote | Nov 30, 19:52 |
-| OpenAI | [Deal Strategist, AMER](https://jobs.ashbyhq.com/openai/1be72f46-cbf0-4039-9b62-615b6238cdac?utm_source=earlyapply) | San Francisco | Nov 30, 19:44 |
-| Datadog | [Product Manager II - RUM](https://careers.datadoghq.com/detail/8430647/?gh_jid=8430647&utm_source=earlyapply) | New York, New York, USA | Nov 30, 19:41 |
-| SoFi | [Senior Director, Consumer Litigator](https://sofi.com/careers/job/8219646003?gh_jid=8219646003&utm_source=earlyapply) | San Francisco, New York | Nov 30, 19:38 |
-| Pinterest | [Principal Machine Learning Engineer, Ads Quality](https://www.pinterestcareers.com/jobs/?gh_jid=8386360&utm_source=earlyapply) | San Francisco, CA, US; Palo Alto, CA, US | Nov 30, 19:20 |
-| OpenAI | [Strategy & Operations Partner, Business Recruiting](https://jobs.ashbyhq.com/openai/30f81604-869b-44f3-bc3a-93b38d5dcf55?utm_source=earlyapply) | San Francisco | Nov 30, 19:17 |
-| Roblox | [Senior Data Scientist, Ads Systems](https://careers.roblox.com/jobs/8412794?gh_jid=8412794&utm_source=earlyapply) | San Mateo, CA, United States | Nov 30, 19:13 |
-| Robinhood | [Physical Security Operations Lead](https://boards.greenhouse.io/robinhood/jobs/8430351?t=gh_src=&gh_jid=8430351&utm_source=earlyapply) | New York, NY | Nov 30, 19:02 |
-| SoFi | [Home Equity Processor](https://sofi.com/careers/job/8207821003?gh_jid=8207821003&utm_source=earlyapply) | Charlotte, NC | Nov 30, 18:52 |
-| Toast | [Bilingual Strategic Cuisines Account Executive (Spanish) - North Bay, CA](https://careers.toasttab.com/jobs?gh_jid=8430374&utm_source=earlyapply) | Napa, CA | Nov 30, 18:38 |
-| GitLab | [Manager, SMB Regional Sales](https://job-boards.greenhouse.io/gitlab/jobs/8963537002?utm_source=earlyapply) | Remote; Remote, France; Remote, Germany; Remote, Spain; Remote, United Kingdom | Nov 30, 18:38 |
-| Toast | [Bilingual Strategic Cuisines Account Executive (Spanish) - Central Coast, CA](https://careers.toasttab.com/jobs?gh_jid=8430357&utm_source=earlyapply) | Monterey, CA | Nov 30, 18:34 |
-| Snowflake | [Software Engineer — Engineering Systems, Continuous Integration](https://jobs.ashbyhq.com/snowflake/588be0e2-889d-4324-a72a-48fc0b1d9594?utm_source=earlyapply) | US-WA-Bellevue | Nov 30, 18:33 |
-| OpenAI | [Investor Ecosystem Marketer](https://jobs.ashbyhq.com/openai/5f1b5dc5-8b89-4df0-8b34-e381ea976a68?utm_source=earlyapply) | San Francisco | Nov 30, 18:29 |
-| OpenAI | [Account Director, Strategics - Korea](https://jobs.ashbyhq.com/openai/1b4d1f86-7b2a-438c-aa6a-c4beacf9e2f5?utm_source=earlyapply) | Seoul, South Korea | Nov 30, 18:24 |
-| Modal | [Forward Deployed Engineer - ML](https://jobs.ashbyhq.com/modal/0d9c249b-f305-4b0e-b325-3242ac7274e7?utm_source=earlyapply) | Stockholm | Nov 30, 18:22 |
-| Okta | [Sr Product Analyst - Procure to Pay](https://www.okta.com/company/careers/opportunity/8420238?gh_jid=8420238&utm_source=earlyapply) | Bengaluru | Nov 30, 18:20 |
-| Gusto | [Software Engineer Internship (Summer 2027)](https://job-boards.greenhouse.io/gusto/jobs/8415853?utm_source=earlyapply) | New York, NY - Hybrid; San Francisco, CA - Hybrid | Nov 30, 18:17 |
-| Pinterest | [Staff Software Engineer, Ads Formats](https://www.pinterestcareers.com/jobs/?gh_jid=8274387&utm_source=earlyapply) | San Francisco, CA, US; Palo Alto, CA, US | Nov 30, 18:09 |
-| Brex | [Lifecycle Marketing Manager, Retention and Integrated Campaigns](https://www.brex.com/careers/8965546002?gh_jid=8965546002&utm_source=earlyapply) | Seattle, Washington, United States | Nov 30, 17:59 |
-| Brex | [Lifecycle Marketing Manager, Retention and Integrated Campaigns](https://www.brex.com/careers/8965545002?gh_jid=8965545002&utm_source=earlyapply) | New York, New York, United States | Nov 30, 17:59 |
-| Brex | [Lifecycle Marketing Manager, Retention and Integrated Campaigns](https://www.brex.com/careers/8965506002?gh_jid=8965506002&utm_source=earlyapply) | San Francisco, California, United States | Nov 30, 17:59 |
-| OpenAI | [Software Engineer, Businesses on ChatGPT](https://jobs.ashbyhq.com/openai/9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479?utm_source=earlyapply) | San Francisco | Nov 30, 17:59 |
-| Okta | [Product Marketing Manager, Ecosystem](https://www.okta.com/company/careers/opportunity/8407547?gh_jid=8407547&utm_source=earlyapply) | San Francisco, CA, United States | Nov 30, 17:58 |
-| Okta | [Director, Business Critical and Crises Communications](https://www.okta.com/company/careers/opportunity/8407529?gh_jid=8407529&utm_source=earlyapply) | San Francisco, CA, United States | Nov 30, 17:58 |
-| Pinterest | [Lead Ads Product Marketing Manager, RMNs & CPG](https://www.pinterestcareers.com/jobs/?gh_jid=8219728&utm_source=earlyapply) | San Francisco, CA, US; Remote, US | Nov 30, 17:55 |
-| Cloudflare | [Senior Product Manager, Workers AI](https://boards.greenhouse.io/cloudflare/jobs/8396130?gh_jid=8396130&utm_source=earlyapply) | In-Office | Nov 30, 17:51 |
-| Toast | [Software Engineer, Embedded Finance](https://careers.toasttab.com/jobs?gh_jid=8379498&utm_source=earlyapply) | Remote - Canada | Nov 30, 17:47 |
-| Samsara | [Enterprise Sales Engineer - TOLA](https://www.samsara.com/company/careers/roles/7985041?gh_jid=7985041&utm_source=earlyapply) | Remote - OK; Remote - TX | Nov 30, 17:47 |
-| GitLab | [Intermediate Backend Engineer, Abuse Engineering](https://job-boards.greenhouse.io/gitlab/jobs/8950620002?utm_source=earlyapply) | Remote, Canada | Nov 30, 17:46 |
-| OpenAI | [Structured Finance, Sr Manager](https://jobs.ashbyhq.com/openai/6e09394f-9915-43e2-a67a-bc4060aa0178?utm_source=earlyapply) | San Francisco | Nov 30, 17:43 |
-| Squarespace | [Director of Enterprise Technology](http://www.squarespace.com/about/careers?gh_jid=8429737&utm_source=earlyapply) | New York City | Nov 30, 17:37 |
-| MongoDB | [Staff Data Product Manager, Finance](https://www.mongodb.com/careers/job/?gh_jid=8397111&utm_source=earlyapply) | New York City; Palo Alto | Nov 30, 17:27 |
-| Brex | [Senior Finance Manager, Marketing](https://www.brex.com/careers/8965492002?gh_jid=8965492002&utm_source=earlyapply) | San Francisco, California, United States | Nov 30, 17:26 |
-| Cloudflare | [Senior Account Executive, Startups (Southeast)](https://boards.greenhouse.io/cloudflare/jobs/8411781?gh_jid=8411781&utm_source=earlyapply) | Distributed | Nov 30, 17:18 |
-| Cloudflare | [Senior Startups Growth Account Executive](https://boards.greenhouse.io/cloudflare/jobs/8412706?gh_jid=8412706&utm_source=earlyapply) | Distributed | Nov 30, 17:16 |
-| Airbnb | [Senior Program Operations Manager](https://careers.airbnb.com/positions/8412834?gh_jid=8412834&utm_source=earlyapply) | United States | Nov 30, 17:15 |
-| Stripe | [Payments Fraud Investigator](https://stripe.com/jobs/search?gh_jid=8329721&utm_source=earlyapply) | Dublin | Nov 30, 17:13 |
-| Roblox | [Safety Threat Investigator](https://careers.roblox.com/jobs/8411939?gh_jid=8411939&utm_source=earlyapply) | San Mateo, CA, United States | Nov 30, 17:13 |
-| Asana | [Senior Product Designer, Platform (Integrations & Permissions)](https://www.asana.com/jobs/apply/8415618?gh_jid=8415618&utm_source=earlyapply) | Vancouver, BC | Nov 30, 17:11 |
-| GitLab | [Senior Global Process Owner Deal Desk](https://job-boards.greenhouse.io/gitlab/jobs/8945959002?utm_source=earlyapply) | Remote, United States | Nov 30, 17:05 |
-| Snowflake | [Senior District Manager](https://jobs.ashbyhq.com/snowflake/8565303f-287a-4000-9230-22c09afdd2aa?utm_source=earlyapply) | DE-Germany-Remote | Nov 30, 16:59 |
-| Elastic | [Site Reliability Engineer - Platform Infrastructure](https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096&utm_source=earlyapply) | United States | Nov 30, 16:50 |
-| Dropbox | [Software Asset Management Analyst](https://jobs.dropbox.com/listing/8328497?gh_jid=8328497&utm_source=earlyapply) | Remote - Poland | Nov 30, 16:34 |
-| ElevenLabs | [Global Banking & Financial Services Industry Lead](https://jobs.ashbyhq.com/ElevenLabs/8087977b-f97b-489e-b144-c9444e3d04ad?utm_source=earlyapply) | United States | Nov 30, 16:34 |
-| Dropbox | [Software Asset Management Analyst](https://jobs.dropbox.com/listing/8328496?gh_jid=8328496&utm_source=earlyapply) | Remote - Mexico | Nov 30, 16:34 |
-| Okta | [Director of Strategic Projects – Global Revenue Strategy & Operations](https://www.okta.com/company/careers/opportunity/8415493?gh_jid=8415493&utm_source=earlyapply) | Georgia Remote | Nov 30, 16:22 |
-| Elastic | [Consulting Architect (Public Sector)](https://jobs.elastic.co/jobs?gh_jid=8411319&gh_jid=8411319&utm_source=earlyapply) | Paris, France | Nov 30, 16:22 |
-| ElevenLabs | [Global Healthcare Industry Lead](https://jobs.ashbyhq.com/ElevenLabs/0a4415c0-d16e-4ae2-9e65-1c77f9dbdedf?utm_source=earlyapply) | United States | Nov 30, 16:13 |
-| Toast | [Software Engineer II - International, Payments](https://careers.toasttab.com/jobs?gh_jid=8429804&utm_source=earlyapply) | Dublin, Ireland | Nov 30, 16:01 |
-| Stripe | [Integration Reliability Engineer, Payment Intelligence](https://stripe.com/jobs/search?gh_jid=8429801&utm_source=earlyapply) | Toronto | Nov 30, 15:56 |
-| OpenAI | [Value Engineer](https://jobs.ashbyhq.com/openai/7d169d76-5f29-422c-824f-892ffbab15b9?utm_source=earlyapply) | London, UK | Nov 30, 15:55 |
-| OpenAI | [Regional Sales Manager, Scaled Ads Solutions](https://jobs.ashbyhq.com/openai/6febb1f2-99dc-4721-9905-2070bad33c09?utm_source=earlyapply) | Dublin, Ireland | Nov 30, 15:26 |
-| MongoDB | [Manager, Solutions Architecture](https://www.mongodb.com/careers/job/?gh_jid=8418985&utm_source=earlyapply) | Mumbai | Nov 30, 15:25 |
-| SoFi | [Influencer Strategist](https://sofi.com/careers/job/8217415003?gh_jid=8217415003&utm_source=earlyapply) | New York, New York | Nov 30, 15:24 |
-| Datadog | [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916&utm_source=earlyapply) | New York, New York, USA | Nov 30, 15:23 |
-| Anthropic | [GTM Strategy and Operations, EMEA](https://job-boards.greenhouse.io/anthropic/jobs/5481221008?utm_source=earlyapply) | London, UK | Nov 30, 15:19 |
-| MongoDB | [Staff Engineer](https://www.mongodb.com/careers/job/?gh_jid=8332696&utm_source=earlyapply) | Gurugram | Nov 30, 15:19 |
-| Stripe | [Customer Success Advisor](https://stripe.com/jobs/search?gh_jid=8404140&utm_source=earlyapply) | Dublin | Nov 30, 15:18 |
-| Notion | [Americas Workplace Lead](https://jobs.ashbyhq.com/notion/a0d54166-33c2-48aa-ba2e-06a18bb212ad?utm_source=earlyapply) | San Francisco, California | Nov 30, 15:14 |
-| Snowflake | [Senior Manager, Solution Engineering - Public Sector](https://jobs.ashbyhq.com/snowflake/5008c8de-ee9b-48d0-bede-b0ed77c67af3?utm_source=earlyapply) | GB-London | Nov 30, 15:14 |
-| Raisin | [Intern Bank Intelligence (m/f/d)](https://job-boards.eu.greenhouse.io/raisin/jobs/5054820101?utm_source=earlyapply) | Berlin, Berlin, Germany | Nov 30, 15:11 |
-| Datadog | [Sales Engineer 3 (Customer Success)](https://careers.datadoghq.com/detail/8386438/?gh_jid=8386438&utm_source=earlyapply) | Denver, Colorado, USA; San Francisco, California, USA | Nov 30, 15:06 |
-| Wise | [Supplemental Sales Agent - Houston, TX](https://job-boards.greenhouse.io/wise/jobs/6273504004?utm_source=earlyapply) | Houston, TX | Nov 30, 15:04 |
-| Raisin | [Senior Software Engineer - Customer Payments (m/f/d)](https://job-boards.eu.greenhouse.io/raisin/jobs/5028493101?utm_source=earlyapply) | Berlin, Berlin, Germany | Nov 30, 15:03 |
-| Contentful | [Mid Market Account Executive - BNL (f/m/d)](https://job-boards.greenhouse.io/contentful/jobs/8429646?utm_source=earlyapply) | Amsterdam, North Holland, Netherlands | Nov 30, 14:56 |
-| Faire | [Staff Software Engineer - Product Security](https://boards.greenhouse.io/faire/jobs/8964441002?gh_jid=8964441002&utm_source=earlyapply) | San Francisco, CA | Nov 30, 14:28 |
-| Faire | [Staff Software Engineer - Product Security](https://boards.greenhouse.io/faire/jobs/8964438002?gh_jid=8964438002&utm_source=earlyapply) | Toronto, ON | Nov 30, 14:28 |
-| Cloudflare | [Senior Equity & Technical Accountant](https://boards.greenhouse.io/cloudflare/jobs/8414868?gh_jid=8414868&utm_source=earlyapply) | Hybrid | Nov 30, 14:28 |
-| Okta | [Senior Identity Specialist-Governance](https://www.okta.com/company/careers/opportunity/8379112?gh_jid=8379112&utm_source=earlyapply) | Bengaluru, India | Nov 30, 14:24 |
-| Notion | [Solutions Consultant Manager, Commercial](https://jobs.ashbyhq.com/notion/81706c75-51b2-462b-ac20-910e9c322d44?utm_source=earlyapply) | New York, New York | Nov 30, 14:22 |
-| Datadog | [Commercial Account Executive - France](https://careers.datadoghq.com/detail/8418996/?gh_jid=8418996&utm_source=earlyapply) | Amsterdam, The Netherlands; Dublin, Ireland | Nov 30, 14:12 |
-| Spotify | [Senior Product Manager - Core Experience, Playback](https://jobs.lever.co/spotify/2e14b737-4949-464f-85fe-424b15bc9b32?utm_source=earlyapply) | London | Nov 30, 13:56 |
-| Zscaler | [Marketing Manager, Marketing Programs & Experience](https://job-boards.greenhouse.io/zscaler/jobs/5304059007?utm_source=earlyapply) | Tokyo, JPN | Nov 30, 13:02 |
-| Snowflake | [Account Executive, Latin America](https://jobs.ashbyhq.com/snowflake/896da8fd-2829-44d4-a91c-0ce10daa4989?utm_source=earlyapply) | BR-Brazil-Remote | Nov 30, 12:59 |
-| Cloudflare | [Senior Customer Engineer, Digital Natives](https://boards.greenhouse.io/cloudflare/jobs/8392921?gh_jid=8392921&utm_source=earlyapply) | Hybrid | Nov 30, 12:24 |
-| Stripe | [Account Executive , New Business - Italy](https://stripe.com/jobs/search?gh_jid=8421102&utm_source=earlyapply) | Milan, Italy | Nov 30, 12:15 |
-| Databricks | [Deployment Strategist, FDE](https://databricks.com/company/careers/open-positions/job?gh_jid=8922947002&utm_source=earlyapply) | Tokyo, Japan | Nov 30, 12:14 |
-| Stripe | [Account Executive, Enterprise, Irish Market](https://stripe.com/jobs/search?gh_jid=8420599&utm_source=earlyapply) | Dublin | Nov 30, 12:09 |
-| Monzo | [Senior Director, Commercial Operations](https://job-boards.greenhouse.io/monzo/jobs/8213285?utm_source=earlyapply) | London | Nov 30, 11:44 |
-| Monzo | [TechOps Platform Specialist](https://job-boards.greenhouse.io/monzo/jobs/8260843?utm_source=earlyapply) | Cardiff, London or Remote (UK) | Nov 30, 11:26 |
-| Cloudflare | [Systems Engineer - CI](https://boards.greenhouse.io/cloudflare/jobs/8418051?gh_jid=8418051&utm_source=earlyapply) | Hybrid | Nov 30, 11:08 |
-| MongoDB | [Senior Consulting Engineer](https://www.mongodb.com/careers/job/?gh_jid=8428072&utm_source=earlyapply) | Mumbai | Nov 30, 10:59 |
-| Squarespace | [Software Engineer, Business Systems](http://www.squarespace.com/about/careers?gh_jid=8378691&utm_source=earlyapply) | Dublin | Nov 30, 10:59 |
-| Samsara | [Customer Success Account Manager, Mid-Market](https://www.samsara.com/company/careers/roles/8429141?gh_jid=8429141&utm_source=earlyapply) | Remote - France | Nov 30, 10:38 |
-| Elastic | [Senior Software Engineer - Node - Search Inference - Platform](https://jobs.elastic.co/jobs?gh_jid=8429139&gh_jid=8429139&utm_source=earlyapply) | United Kingdom | Nov 30, 10:37 |
-| Elastic | [Senior Software Engineer - Node - Search Inference - Platform](https://jobs.elastic.co/jobs?gh_jid=8429134&gh_jid=8429134&utm_source=earlyapply) | Spain | Nov 30, 10:37 |
-| Elastic | [Senior Software Engineer - Node - Search Inference - Platform](https://jobs.elastic.co/jobs?gh_jid=8419304&gh_jid=8419304&utm_source=earlyapply) | Israel | Nov 30, 10:37 |
-| Elastic | [Senior Software Engineer - Node - Search Inference - Platform](https://jobs.elastic.co/jobs?gh_jid=8412110&gh_jid=8412110&utm_source=earlyapply) | Greece | Nov 30, 10:37 |
-| Snowflake | [Sales Development Representative](https://jobs.ashbyhq.com/snowflake/4afad196-1725-4e18-bbb0-16e7903f81d7?utm_source=earlyapply) | GB-London | Nov 30, 10:35 |
-| Cloudflare | [Software Engineer, Developer and Agent Tools](https://boards.greenhouse.io/cloudflare/jobs/8417746?gh_jid=8417746&utm_source=earlyapply) | Hybrid | Nov 30, 10:30 |
-| Cloudflare | [Manager of Developer Events](https://boards.greenhouse.io/cloudflare/jobs/8411710?gh_jid=8411710&utm_source=earlyapply) | Hybrid | Nov 30, 10:17 |
-| Spotify | [Music Marketing Manager - Korea](https://jobs.lever.co/spotify/b86e68a0-cf4a-4ec9-8667-eb3a44e2ed06?utm_source=earlyapply) | Seoul | Nov 30, 10:15 |
-| ElevenLabs | [Account Manager - Nordics](https://jobs.ashbyhq.com/ElevenLabs/dc9950e5-88da-4070-8fa2-c1813f24fe94?utm_source=earlyapply) | Sweden | Nov 30, 10:13 |
-| Cloudflare | [Account Executive Public Sector UKI Central Government](https://boards.greenhouse.io/cloudflare/jobs/8398623?gh_jid=8398623&utm_source=earlyapply) | Hybrid | Nov 30, 09:41 |
-| Cloudflare | [Senior Named Account Executive](https://boards.greenhouse.io/cloudflare/jobs/8379711?gh_jid=8379711&utm_source=earlyapply) | In-Office | Nov 30, 09:20 |
-| Databricks | [Sr. Solutions Enigneer (Pre-sales) - Digital Native Business (DNB)](https://databricks.com/company/careers/open-positions/job?gh_jid=8785041002&utm_source=earlyapply) | Tokyo, Japan | Nov 30, 08:40 |
-| Snowflake | [Forward Deployed Engineer](https://jobs.ashbyhq.com/snowflake/d5717e58-41aa-4e77-9385-721de688df9e?utm_source=earlyapply) | AU-Sydney | Nov 30, 08:34 |
-| Databricks | [Solutions Architect (Pre-sales) - Retail & Consumer Goods](https://databricks.com/company/careers/open-positions/job?gh_jid=8785059002&utm_source=earlyapply) | Tokyo, Japan | Nov 30, 08:28 |
-| Databricks | [Solutions Architect (Pre-sales) - Utilities/ Energy](https://databricks.com/company/careers/open-positions/job?gh_jid=8874896002&utm_source=earlyapply) | Tokyo, Japan | Nov 30, 08:19 |
-| Databricks | [Solutions Architect (Pre-sales) - Kansai Region](https://databricks.com/company/careers/open-positions/job?gh_jid=8937336002&utm_source=earlyapply) | Remote - Japan | Nov 30, 08:13 |
-| Databricks | [Solutions Architect (Pre-sales) - FSI (Financial Services Industry)](https://databricks.com/company/careers/open-positions/job?gh_jid=8937342002&utm_source=earlyapply) | Tokyo, Japan | Nov 30, 08:07 |
-| Zscaler | [Professional Services Consultant](https://job-boards.greenhouse.io/zscaler/jobs/5307244007?utm_source=earlyapply) | Bangalore, IND; Mohali, IND | Nov 30, 07:35 |
-| Zscaler | [Professional Services Consultant](https://job-boards.greenhouse.io/zscaler/jobs/5307240007?utm_source=earlyapply) | Bangalore, IND | Nov 30, 07:28 |
-| Zscaler | [Senior Professional Services Consultant](https://job-boards.greenhouse.io/zscaler/jobs/5307233007?utm_source=earlyapply) | Bangalore, IND | Nov 30, 07:15 |
-| Stripe | [Legal Entity Controller](https://stripe.com/jobs/search?gh_jid=8364864&utm_source=earlyapply) | Bangalore | Nov 30, 07:11 |
-| Perplexity | [Member of Technical Staff (Software Engineer, Training Infrastructure)](https://jobs.ashbyhq.com/Perplexity/ec527647-fa98-4a40-bd7b-531daceab188?utm_source=earlyapply) | San Francisco | Nov 30, 05:52 |
-| Perplexity | [Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)](https://jobs.ashbyhq.com/Perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0?utm_source=earlyapply) | San Francisco | Nov 30, 05:52 |
-| Perplexity | [Member of Technical Staff (Secure Intelligence Institute)](https://jobs.ashbyhq.com/Perplexity/27fd5ab3-472e-42c8-b7b0-2526d42507a5?utm_source=earlyapply) | San Francisco | Nov 30, 05:51 |
-| Perplexity | [Member of Technical Staff (AI Software Engineer, Agent Engine)](https://jobs.ashbyhq.com/Perplexity/a095d600-f2a8-456b-bfc5-a6767be0a90b?utm_source=earlyapply) | San Francisco | Nov 30, 05:51 |
-| Perplexity | [Engineering Manager (Agent Engine)](https://jobs.ashbyhq.com/Perplexity/9f00b1f1-f32c-40ec-a513-bed3a3c6da8d?utm_source=earlyapply) | San Francisco | Nov 30, 05:51 |
-| Databricks | [Senior Staff Security Assurance Engineer - Public Sector](https://databricks.com/company/careers/open-positions/job?gh_jid=8811715002&utm_source=earlyapply) | Remote - Virginia; Remote - Washington D.C.; United States | Nov 30, 05:40 |
-| Vercel | [Security Software Engineer, Detection & Response](https://job-boards.greenhouse.io/vercel/jobs/6273062004?utm_source=earlyapply) | Remote - United States | Nov 30, 05:05 |
-| ElevenLabs | [GTM Lead - Outbound & Prospecting](https://jobs.ashbyhq.com/ElevenLabs/f82da674-f6c8-4035-86ef-ff61a7f9cf9c?utm_source=earlyapply) | San Francisco | Nov 30, 04:24 |
+| Databricks | [Enterprise Account Executive, Benelux](https://databricks.com/company/careers/open-positions/job?gh_jid=8630913002&utm_source=earlyapply) | Amsterdam, Netherlands | Dec 02, 11:29 |
+| GitLab | [Professional Services Technical Architect, EMEA](https://job-boards.greenhouse.io/gitlab/jobs/8961873002?utm_source=earlyapply) | Remote, France; Remote, Spain | Dec 02, 10:45 |
+| MongoDB | [Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8419377&utm_source=earlyapply) | Dublin | Dec 02, 10:29 |
+| Airbnb | [Senior Influencer Manager](https://careers.airbnb.com/positions/8435497?gh_jid=8435497&utm_source=earlyapply) | Paris, France | Dec 02, 10:25 |
+| OpenAI | [Manager, Applied AI Architects (India)](https://jobs.ashbyhq.com/openai/66421a9a-d7be-4a42-84a2-4aea105a45ee?utm_source=earlyapply) | Delhi, India | Dec 02, 09:57 |
+| Okta | [Senior Product Analyst - Finance (RTR)](https://www.okta.com/company/careers/opportunity/8432325?gh_jid=8432325&utm_source=earlyapply) | Bengaluru | Dec 02, 09:50 |
+| Zscaler | [Customer Support Associate I](https://job-boards.greenhouse.io/zscaler/jobs/5263575007?utm_source=earlyapply) | Bangalore, IND; Mohali, IND | Dec 02, 09:41 |
+| OpenAI | [Head of Employee Relations & Investigations, International](https://jobs.ashbyhq.com/openai/a6c45d7f-b4ea-40a9-9049-7e1cf5efaf0c?utm_source=earlyapply) | Singapore | Dec 02, 09:17 |
+| Okta | [Staff Software Engineer](https://www.okta.com/company/careers/opportunity/8236496?gh_jid=8236496&utm_source=earlyapply) | Bengaluru, India | Dec 02, 09:16 |
+| OpenAI | [Senior Employee Relations Partner — APAC](https://jobs.ashbyhq.com/openai/6a0143d8-d21c-42c2-b6f2-ae52b5b1fbaa?utm_source=earlyapply) | Singapore | Dec 02, 09:16 |
+| Snowflake | [Solution Engineering Manager (Expansion)](https://jobs.ashbyhq.com/snowflake/cdab7f79-0a7b-4183-bffc-a0ac0ad59c90?utm_source=earlyapply) | DE-Germany-Remote | Dec 02, 08:54 |
+| Snowflake | [Solution Engineering Manager (Acquisition)](https://jobs.ashbyhq.com/snowflake/6598343f-0096-4ea7-b635-5b06a1c3c37c?utm_source=earlyapply) | DE-Germany-Remote | Dec 02, 08:54 |
+| Cloudflare | [Senior Business Manager, China-to-Global](https://boards.greenhouse.io/cloudflare/jobs/8405298?gh_jid=8405298&utm_source=earlyapply) | Hybrid | Dec 02, 07:18 |
+| Toast | [Enterprise Project Coordinator](https://careers.toasttab.com/jobs?gh_jid=8410928&utm_source=earlyapply) | Chennai | Dec 02, 06:55 |
+| MongoDB | [Product Manager, Tax and Treasury Systems](https://www.mongodb.com/careers/job/?gh_jid=8395643&utm_source=earlyapply) | United States | Dec 02, 06:44 |
+| Okta | [Corporate Account Executive, Okta](https://www.okta.com/company/careers/opportunity/8420186?gh_jid=8420186&utm_source=earlyapply) | Tokyo | Dec 02, 06:42 |
+| Cloudflare | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8418607?gh_jid=8418607&utm_source=earlyapply) | In-Office | Dec 02, 06:37 |
+| Anthropic | [Partner Sales Manager](https://job-boards.greenhouse.io/anthropic/jobs/5497417008?utm_source=earlyapply) | Tokyo, Japan | Dec 02, 05:36 |
+| Cloudflare | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8418860?gh_jid=8418860&utm_source=earlyapply) | Hybrid | Dec 02, 05:22 |
+| Airbnb | [Senior Operations Specialist, Luxe](https://careers.airbnb.com/positions/8432420?gh_jid=8432420&utm_source=earlyapply) | Gurgaon, India | Dec 02, 05:08 |
+| Anthropic | [Commercial Counsel, Product Partnerships](https://job-boards.greenhouse.io/anthropic/jobs/5494132008?utm_source=earlyapply) | San Francisco, CA / New York City, NY | Dec 02, 04:22 |
+| Databricks | [Sr. Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8874902002&utm_source=earlyapply) | Mumbai, India | Dec 02, 03:49 |
+| Databricks | [Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8885069002&utm_source=earlyapply) | Bengaluru, India | Dec 02, 03:41 |
+| Anthropic | [Lifecycle Marketing, Claude.ai Retention & Monetization](https://job-boards.greenhouse.io/anthropic/jobs/5498537008?utm_source=earlyapply) | San Francisco, CA | Dec 02, 03:37 |
+| Notion | [Business Development Manager](https://jobs.ashbyhq.com/notion/2598a1ed-5164-40fd-be3a-28aa5e72f083?utm_source=earlyapply) | Tokyo, Japan | Dec 02, 03:12 |
+| Plaid | [Technical Recruiter - Specialized Eng](https://jobs.ashbyhq.com/plaid/aede5b88-a25a-4d43-b867-4e7d50f5a7e2?utm_source=earlyapply) | Remote United States | Dec 02, 02:20 |
+| Robinhood | [Senior Software Engineer, Developer Infrastructure -I5](https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&gh_jid=8329091&utm_source=earlyapply) | Menlo Park, CA | Dec 02, 02:18 |
+| Perplexity | [Research Site Lead (London)](https://jobs.ashbyhq.com/Perplexity/87344412-2db9-42e9-919b-cf18872be670?utm_source=earlyapply) | London | Dec 02, 02:10 |
+| Zscaler | [Commercial Account Executive](https://job-boards.greenhouse.io/zscaler/jobs/5301465007?utm_source=earlyapply) | Melbourne, AUS; Sydney, AUS | Dec 02, 01:57 |
+| Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8221921003?utm_source=earlyapply) | Remote US | Dec 02, 01:53 |
+| Twilio | [Technical Support Engineer 2](https://job-boards.greenhouse.io/twilio/jobs/8414242?utm_source=earlyapply) | Remote - India | Dec 02, 01:50 |
+| Stripe | [Renewals Specialist](https://stripe.com/jobs/search?gh_jid=8432344&utm_source=earlyapply) | Singapore | Dec 02, 01:45 |
+| Brex | [Senior Product Manager, Travel](https://www.brex.com/careers/8967972002?gh_jid=8967972002&utm_source=earlyapply) | New York, New York, United States | Dec 02, 01:34 |
+| Brex | [Senior Product Manager, Travel](https://www.brex.com/careers/8967971002?gh_jid=8967971002&utm_source=earlyapply) | Seattle, Washington, United States | Dec 02, 01:34 |
+| Brex | [Senior Product Manager, Travel](https://www.brex.com/careers/8967970002?gh_jid=8967970002&utm_source=earlyapply) | San Francisco, California, United States | Dec 02, 01:34 |
+| Coinbase | [Sr. Manager, Platform and Detection Engineering](https://www.coinbase.com/careers/positions/8431808?gh_jid=8431808&utm_source=earlyapply) | Remote - USA | Dec 02, 01:33 |
+| Airbnb | [Legal Intern, Privacy](https://careers.airbnb.com/positions/8431495?gh_jid=8431495&utm_source=earlyapply) | United States | Dec 02, 01:26 |
+| Cloudflare | [Industries & Solutions](https://boards.greenhouse.io/cloudflare/jobs/8407679?gh_jid=8407679&utm_source=earlyapply) | Hybrid | Dec 02, 01:17 |
+| OpenAI | [Manager, Applied AI Engineering (SMB & Mid-Market)](https://jobs.ashbyhq.com/openai/6af8c527-2ac7-4a17-8f4b-e8450eae2a85?utm_source=earlyapply) | San Francisco | Dec 02, 01:08 |
+| Cloudflare | [Director, Strategic Industry Lead - Healthcare](https://boards.greenhouse.io/cloudflare/jobs/8406806?gh_jid=8406806&utm_source=earlyapply) | Hybrid | Dec 02, 00:57 |
+| Cloudflare | [Director, Strategic Industry Lead - Enterprise Technology](https://boards.greenhouse.io/cloudflare/jobs/8406689?gh_jid=8406689&utm_source=earlyapply) | Hybrid | Dec 02, 00:56 |
+| Cloudflare | [Director, Strategic Industry Lead - Industrials](https://boards.greenhouse.io/cloudflare/jobs/8401185?gh_jid=8401185&utm_source=earlyapply) | Hybrid | Dec 02, 00:51 |
+| Affirm | [Software Engineer II, Fullstack (Zero to One Labs)](https://job-boards.greenhouse.io/affirm/jobs/8207835003?utm_source=earlyapply) | Remote Canada | Dec 02, 00:49 |
+| Discord | [Workplace Ops Program Manager - Lisbon](https://job-boards.greenhouse.io/discord/jobs/8911662002?utm_source=earlyapply) | Lisbon | Dec 02, 00:15 |
+| Snowflake | [Senior Solution Engineer](https://jobs.ashbyhq.com/snowflake/a5e82d44-7509-4e1b-a651-ea0934b82a82?utm_source=earlyapply) | US-MA-Boston | Dec 02, 00:05 |
+| Chime | [Senior Data Solutions Analyst, People Analytics](https://boards.greenhouse.io/chime/jobs/8964829002?gh_jid=8964829002&utm_source=earlyapply) | San Francisco, CA, USA | Dec 02, 00:01 |
+| OpenAI | [Head of Commercial Growth, Scaled - Ads Solutions](https://jobs.ashbyhq.com/openai/35a63caa-1dc7-4c27-adad-2a9f2ea44142?utm_source=earlyapply) | San Francisco | Dec 01, 23:58 |
+| Instacart | [Senior Salesforce Developer](https://instacart.careers/job/?gh_jid=8415368&utm_source=earlyapply) | United States - Remote | Dec 01, 23:40 |
+| Dropbox | [Product Marketing Manager, Dropbox Platform](https://jobs.dropbox.com/listing/8412492?gh_jid=8412492&utm_source=earlyapply) | Remote - US: Select locations | Dec 01, 23:39 |
+| Dropbox | [Product Marketing Manager, DBX Platforms](https://jobs.dropbox.com/listing/8412493?gh_jid=8412493&utm_source=earlyapply) | Remote - Canada: Select locations | Dec 01, 23:39 |
+| Discord | [Senior Developer Advocate, Gaming Advertising](https://job-boards.greenhouse.io/discord/jobs/8953922002?utm_source=earlyapply) | San Francisco Bay Area | Dec 01, 23:36 |
+| Staffbase | [Solutions Engineer, Demo & AI Tooling](https://job-boards.greenhouse.io/staffbase/jobs/8967899002?utm_source=earlyapply) | New York, New York, United States | Dec 01, 23:32 |
+| Anthropic | [Treasury, FX Risk Management](https://job-boards.greenhouse.io/anthropic/jobs/5497077008?utm_source=earlyapply) | New York City, NY; San Francisco, CA; Seattle, WA | Dec 01, 23:30 |
+| Snowflake | [RVP, Solution Engineering - Southwest](https://jobs.ashbyhq.com/snowflake/1a7e63f5-8805-4424-b6c8-8158f6c69f7c?utm_source=earlyapply) | US-CA-Remote | Dec 01, 23:25 |
+| Stripe | [Product Operations Manager](https://stripe.com/jobs/search?gh_jid=8435342&utm_source=earlyapply) | NYC, SF, Seattle, US | Dec 01, 23:19 |
+| Plaid | [Technical Support Engineer](https://jobs.ashbyhq.com/plaid/ba9d3d9d-7df9-4cbe-98e8-0f33f3ccc847?utm_source=earlyapply) | London Office | Dec 01, 23:15 |
+| Anthropic | [Product Policy Manager, Product Risk](https://job-boards.greenhouse.io/anthropic/jobs/5498228008?utm_source=earlyapply) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | Dec 01, 23:12 |
+| Gusto | [Anti Money Laundering Investigations Manager](https://job-boards.greenhouse.io/gusto/jobs/8395031?utm_source=earlyapply) | Denver, CO - Hybrid | Dec 01, 23:05 |
+| Anthropic | [Product Policy Manager, Access Programs](https://job-boards.greenhouse.io/anthropic/jobs/5498210008?utm_source=earlyapply) | San Francisco, CA; Seattle, WA | Dec 01, 23:02 |
+| Anthropic | [Product Manager, GTM Agents](https://job-boards.greenhouse.io/anthropic/jobs/5497327008?utm_source=earlyapply) | New York City, NY; San Francisco, CA; Seattle, WA | Dec 01, 23:01 |
+| OpenAI | [Recruiting Coordinator, Singapore](https://jobs.ashbyhq.com/openai/f8220ab7-4a34-44bd-8bcb-b080bde9532c?utm_source=earlyapply) | Singapore | Dec 01, 23:00 |
+| Anthropic | [Senior Director, Technical Accounting - Financial Instruments](https://job-boards.greenhouse.io/anthropic/jobs/5497793008?utm_source=earlyapply) | San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC | Dec 01, 22:48 |
+| Anthropic | [Community Engagement Manager, Data Centers (Ohio)](https://job-boards.greenhouse.io/anthropic/jobs/5498412008?utm_source=earlyapply) | Remote-Friendly (Travel Required), United States | Dec 01, 22:48 |
+| Twilio | [Senior Strategic Account Executive](https://job-boards.greenhouse.io/twilio/jobs/8328586?utm_source=earlyapply) | Remote - US | Dec 01, 22:47 |
+| Roblox | [Senior Frontend Software Engineer - Marketplace](https://careers.roblox.com/jobs/8414771?gh_jid=8414771&utm_source=earlyapply) | San Mateo, CA, United States | Dec 01, 22:43 |
+| OpenAI | [Recruiting Coordinator, Dublin](https://jobs.ashbyhq.com/openai/3001c3b2-9e0b-4d90-a1ec-9666f55d7d84?utm_source=earlyapply) | Dublin, Ireland | Dec 01, 22:42 |
+| Cloudflare | [Inside Sales Representative, ANZ](https://boards.greenhouse.io/cloudflare/jobs/8419924?gh_jid=8419924&utm_source=earlyapply) | Hybrid | Dec 01, 22:41 |
+| Cloudflare | [Inside Sales Representative, ASEAN](https://boards.greenhouse.io/cloudflare/jobs/8419926?gh_jid=8419926&utm_source=earlyapply) | Hybrid | Dec 01, 22:41 |
+| Cloudflare | [Senior Named Account Executive, Atlanta or Miami](https://boards.greenhouse.io/cloudflare/jobs/8433972?gh_jid=8433972&utm_source=earlyapply) | Hybrid | Dec 01, 22:38 |
+| Roblox | [Principal Software Engineer - Game Engine Security](https://careers.roblox.com/jobs/8430757?gh_jid=8430757&utm_source=earlyapply) | San Mateo, CA, United States | Dec 01, 22:12 |
+| Notion | [Business Operations & Strategy](https://jobs.ashbyhq.com/notion/0d000633-4a69-4dae-ab5f-da19b5ab8cc0?utm_source=earlyapply) | San Francisco, California | Dec 01, 22:07 |
+| Coinbase | [Complaints Analyst III](https://www.coinbase.com/careers/positions/8434570?gh_jid=8434570&utm_source=earlyapply) | Manila, Philippines | Dec 01, 22:05 |
+| Samsara | [Inbound ADR I](https://www.samsara.com/company/careers/roles/8431404?gh_jid=8431404&utm_source=earlyapply) | Atlanta, Georgia, United States; Phoenix, Arizona, United States | Dec 01, 22:03 |
+| Gusto | [Future Opportunities: Health Insurance Sales](https://job-boards.greenhouse.io/gusto/jobs/8435379?utm_source=earlyapply) | Atlanta, GA - Hybrid; Denver, CO - Hybrid | Dec 01, 22:01 |
+| Coinbase | [Complaints Analyst III](https://www.coinbase.com/careers/positions/8434558?gh_jid=8434558&utm_source=earlyapply) | Manila, Philippines | Dec 01, 22:00 |
+| Coinbase | [Complaints Analyst III](https://www.coinbase.com/careers/positions/8434561?gh_jid=8434561&utm_source=earlyapply) | Manila, Philippines | Dec 01, 21:55 |
+| Stripe | [Sales Manager, Tax](https://stripe.com/jobs/search?gh_jid=8411219&utm_source=earlyapply) | London | Dec 01, 21:53 |
+| Brex | [Workplace Manager](https://www.brex.com/careers/8967507002?gh_jid=8967507002&utm_source=earlyapply) | San Francisco, California, United States | Dec 01, 21:52 |
+| Coinbase | [Complaints Analyst III](https://www.coinbase.com/careers/positions/8434564?gh_jid=8434564&utm_source=earlyapply) | Manila, Philippines | Dec 01, 21:51 |
+| Supabase | [Software Engineer - Pipelines](https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d?utm_source=earlyapply) | Remote, Global | Dec 01, 21:47 |
+| Coinbase | [Complaints Analyst III](https://www.coinbase.com/careers/positions/8434567?gh_jid=8434567&utm_source=earlyapply) | Manila, Philippines | Dec 01, 21:47 |
+| Linear | [Sales Enablement](https://jobs.ashbyhq.com/linear/fd11f7df-e689-466b-ba02-4634075b3db8?utm_source=earlyapply) | North America | Dec 01, 21:46 |
+| Databricks | [Sr. Staff Product Security Engineer](https://databricks.com/company/careers/open-positions/job?gh_jid=8614587002&utm_source=earlyapply) | United States | Dec 01, 21:41 |
+| Scale AI | [Vice President, Chief of Staff to the CEO](https://job-boards.greenhouse.io/scaleai/jobs/4759798005?utm_source=earlyapply) | San Francisco, CA | Dec 01, 21:40 |
+| Snowflake | [Senior Software Engineer- Openflow](https://jobs.ashbyhq.com/snowflake/d93c772a-47c9-441b-a6eb-1c7f51cf1bbc?utm_source=earlyapply) | US-CA-Menlo Park | Dec 01, 21:40 |
+| Lyft | [Staff Engineer, Luxury](https://app.careerpuck.com/job-board/lyft/job/8967678002?gh_jid=8967678002&utm_source=earlyapply) | Toronto, Canada | Dec 01, 21:39 |
+| Coinbase | [Complaints Analyst III](https://www.coinbase.com/careers/positions/8434551?gh_jid=8434551&utm_source=earlyapply) | Manila, Philippines | Dec 01, 21:34 |
+| Coinbase | [Complaints Analyst III](https://www.coinbase.com/careers/positions/8434534?gh_jid=8434534&utm_source=earlyapply) | Remote - Ireland | Dec 01, 21:27 |
+| Gusto | [Senior Partner Manager](https://job-boards.greenhouse.io/gusto/jobs/8396208?utm_source=earlyapply) | Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid | Dec 01, 21:26 |
+| SoFi | [Controls Testing IT Senior Analyst](https://sofi.com/careers/job/8207533003?gh_jid=8207533003&utm_source=earlyapply) | United States | Dec 01, 21:25 |
+| OpenAI | [Regional Sales Manager, Scaled - Ads Solutions](https://jobs.ashbyhq.com/openai/ee7d7fce-8367-4188-b674-e19fe5992f44?utm_source=earlyapply) | New York City | Dec 01, 21:21 |
+| OpenAI | [Head of Commercial Intelligence, Scaled - Ads Solutions](https://jobs.ashbyhq.com/openai/9276dc8b-8c26-4d06-83ec-5804252d193c?utm_source=earlyapply) | San Francisco | Dec 01, 21:21 |
+| Hootsuite | [Co-op/Intern, Product Management - Winter 2027](https://job-boards.greenhouse.io/hootsuite/jobs/8435156?utm_source=earlyapply) | London | Dec 01, 21:13 |
+| Coinbase | [Marketing Insights Analyst, Growth Marketing](https://www.coinbase.com/careers/positions/8434913?gh_jid=8434913&utm_source=earlyapply) | Remote - USA | Dec 01, 21:05 |
+| Twilio | [Senior Executive Business Partner](https://job-boards.greenhouse.io/twilio/jobs/8420905?utm_source=earlyapply) | Remote - US | Dec 01, 21:04 |
+| Twilio | [Software Development Engineer 3](https://job-boards.greenhouse.io/twilio/jobs/8405803?utm_source=earlyapply) | Remote - US | Dec 01, 21:02 |
+| Coinbase | [Complaints Analyst III](https://www.coinbase.com/careers/positions/8434599?gh_jid=8434599&utm_source=earlyapply) | Remote - Ireland | Dec 01, 21:01 |
+| Twilio | [Machine Learning Engineer 4](https://job-boards.greenhouse.io/twilio/jobs/8405831?utm_source=earlyapply) | Remote - US | Dec 01, 21:01 |
+| Samsara | [Sr. Sales Operations Analyst](https://www.samsara.com/company/careers/roles/8435201?gh_jid=8435201&utm_source=earlyapply) | Remote - AZ; Remote - FL; Remote - GA; Remote - NC; Remote - NV; Remote - PA; Remote - TX | Dec 01, 20:59 |
+| Affirm | [Senior Accountant](https://job-boards.greenhouse.io/affirm/jobs/8220084003?utm_source=earlyapply) | Remote Poland | Dec 01, 20:59 |
+| Snowflake | [Technical Revenue Accounting Manager](https://jobs.ashbyhq.com/snowflake/152180f5-43c0-40f1-9343-a90395d91460?utm_source=earlyapply) | US-CA-Menlo Park | Dec 01, 20:52 |
+| SoFi | [AML UAT Data Monitoring Specialist](https://sofi.com/careers/job/8221696003?gh_jid=8221696003&utm_source=earlyapply) | United States | Dec 01, 20:51 |
+| Snowflake | [Senior Strategic Sourcing Manager: AI & Cloud Infrastructure](https://jobs.ashbyhq.com/snowflake/0ddafec6-21fb-4b2a-b7ba-7d137695340c?utm_source=earlyapply) | US-CA-Dublin | Dec 01, 20:51 |
+| Cloudflare | [Events Manager, Developer Platform](https://boards.greenhouse.io/cloudflare/jobs/8402416?gh_jid=8402416&utm_source=earlyapply) | Hybrid | Dec 01, 20:50 |
+| Modal | [Talent Coordinator](https://jobs.ashbyhq.com/modal/ff172c99-c76a-4e32-8f96-22045392f3a7?utm_source=earlyapply) | San Francisco | Dec 01, 20:37 |
+| Geotab | [Senior Team Lead/Manager, AI Software Engineering](https://job-boards.greenhouse.io/geotab/jobs/5492102008?utm_source=earlyapply) | Oakville, Ontario - Canada; Toronto, Ontario - Canada; Waterloo, Ontario - Canada | Dec 01, 20:29 |
+| Samsara | [Sr. Sales Operations Analyst](https://www.samsara.com/company/careers/roles/8400940?gh_jid=8400940&utm_source=earlyapply) | Remote - Calgary; Remote - Edmonton; Remote - Montreal; Remote - Toronto; Remote - Vancouver | Dec 01, 20:24 |
+| Datadog | [Enterprise Sales Engineer - SLED](https://careers.datadoghq.com/detail/8413903/?gh_jid=8413903&utm_source=earlyapply) | California, USA, Remote; Colorado, USA, Remote; Oregon, USA, Remote; Texas, USA, Remote; Washington, USA, Remote | Dec 01, 20:23 |
+| Spotify | [Security Engineering Manager - Enterprise Security](https://jobs.lever.co/spotify/57ef7cdf-f2de-4d23-94cb-d2693b690040?utm_source=earlyapply) | Stockholm | Dec 01, 20:22 |
+| Anthropic | [Content Marketing Manager, Enterprise](https://job-boards.greenhouse.io/anthropic/jobs/5497268008?utm_source=earlyapply) | San Francisco, CA / New York City, NY | Dec 01, 20:15 |
+| Twilio | [Software Engineer Platform Access L3](https://job-boards.greenhouse.io/twilio/jobs/8419044?utm_source=earlyapply) | Remote - US | Dec 01, 20:15 |
+| Palantir | [International Accounting Senior Manager](https://jobs.lever.co/palantir/58d70cd6-362a-42e8-bf89-3feb9025c0d3?utm_source=earlyapply) | Palo Alto, CA | Dec 01, 20:11 |
+| Palantir | [International Accounting Senior Manager](https://jobs.lever.co/palantir/9ba17f4a-9288-46ab-b89d-0fb1b863e2e1?utm_source=earlyapply) | Washington, D.C. | Dec 01, 20:11 |
+| Snowflake | [Senior Marketing Systems Architect](https://jobs.ashbyhq.com/snowflake/bd570db9-73d3-4aa9-a238-307407677cc5?utm_source=earlyapply) | US-CA-Menlo Park | Dec 01, 20:10 |
+| Palantir | [International Accounting Senior Manager](https://jobs.lever.co/palantir/834d0720-5de4-4b46-813b-34db3b751e5c?utm_source=earlyapply) | New York, NY | Dec 01, 20:08 |
+| Duolingo | [Director of Learning Design, Language Learning](https://careers.duolingo.com/jobs/8967441002?gh_jid=8967441002&utm_source=earlyapply) | New York, NY; Pittsburgh, PA | Dec 01, 19:49 |
+| Samsara | [Sr. Sales Operations Analyst](https://www.samsara.com/company/careers/roles/8400938?gh_jid=8400938&utm_source=earlyapply) | Remote - Mexico | Dec 01, 19:23 |
+| OpenAI | [Applied AI Architect, Cyber](https://jobs.ashbyhq.com/openai/7ad26793-3f0d-4336-91e8-1aaf800cfdae?utm_source=earlyapply) | Dublin, Ireland | Dec 01, 19:14 |
+| Spotify | [Security Engineer - Incident Management](https://jobs.lever.co/spotify/b6214bce-71f6-4368-b4eb-055ff3742e86?utm_source=earlyapply) | New York, NY | Dec 01, 19:13 |
+| OpenAI | [Product Manager, Healthcare](https://jobs.ashbyhq.com/openai/7f925a0c-c808-40ab-8daf-bbd5ea2aae2b?utm_source=earlyapply) | San Francisco | Dec 01, 19:03 |
+| OpenAI | [Product Manager, Agent Safety](https://jobs.ashbyhq.com/openai/c33c271c-bb15-4b26-b63c-180a23e1d0f1?utm_source=earlyapply) | San Francisco | Dec 01, 19:02 |
+| Notion | [Manager, Mid-Market Solutions Consultants](https://jobs.ashbyhq.com/notion/3173dcda-294d-4174-a740-fd3a19f83e1f?utm_source=earlyapply) | San Francisco, California | Dec 01, 19:02 |
+| OpenAI | [Partner Programs: Services Lead](https://jobs.ashbyhq.com/openai/34d31401-4bf5-4c2b-9759-4e6dc51c9fd8?utm_source=earlyapply) | US - Remote | Dec 01, 18:59 |
+| OpenAI | [Partner Programs: Technology Program Lead](https://jobs.ashbyhq.com/openai/ae41b4e9-17cf-4dc2-a285-4b734dbb99af?utm_source=earlyapply) | San Francisco | Dec 01, 18:59 |
+| Geotab | [Senior Team Lead/Manager, AI Software Engineering](https://job-boards.greenhouse.io/geotab/jobs/5492104008?utm_source=earlyapply) | Atlanta, Georgia - USA; Detroit, Michigan - USA | Dec 01, 18:49 |
+| Stripe | [Third Party Risk Program Manager](https://stripe.com/jobs/search?gh_jid=8415328&utm_source=earlyapply) | New York, San Francisco, Chicago, Seattle, Toronto | Dec 01, 18:48 |
+| Zscaler | [Commercial Sales Engineer - South](https://job-boards.greenhouse.io/zscaler/jobs/5308657007?utm_source=earlyapply) | Remote - Alabama, USA; Remote - Florida, USA; Remote - Georgia, USA; Remote - North Carolina, USA; Remote - South Carolina, USA | Dec 01, 18:45 |
+| Affirm | [Software Engineer II, Fullstack (Zero to One Labs)](https://job-boards.greenhouse.io/affirm/jobs/8207833003?utm_source=earlyapply) | Remote US | Dec 01, 18:28 |
+| Databricks | [Sr. Technical Program Manager, FDE](https://databricks.com/company/careers/open-positions/job?gh_jid=8950954002&utm_source=earlyapply) | USCA | Dec 01, 18:13 |
+| Databricks | [Sr. Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8927839002&utm_source=earlyapply) | United States | Dec 01, 18:08 |
+| Affirm | [Senior Software Engineer, Fullstack (Capital Orchestration)](https://job-boards.greenhouse.io/affirm/jobs/8208580003?utm_source=earlyapply) | Remote US | Dec 01, 17:53 |
+| Databricks | [Solutions Architect, CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8967232002&utm_source=earlyapply) | Berlin, Germany; Munich, Germany | Dec 01, 17:50 |
+| Databricks | [Solutions Architect, CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8967229002&utm_source=earlyapply) | Amsterdam, Netherlands | Dec 01, 17:49 |
+| Databricks | [Solutions Architect, CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8967226002&utm_source=earlyapply) | Paris, France | Dec 01, 17:49 |
+| Databricks | [Solutions Architect, CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8927851002&utm_source=earlyapply) | London, United Kingdom | Dec 01, 17:48 |
+| Replit | [Administrative Assistant](https://jobs.ashbyhq.com/replit/e3d91c87-8f27-46eb-8666-0d6c1564797a?utm_source=earlyapply) | Foster City, CA | Dec 01, 17:40 |
+| MongoDB | [Senior Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8429866&utm_source=earlyapply) | Israel | Dec 01, 17:39 |
+| Okta | [Renewals Strategy and Operations Manager](https://www.okta.com/company/careers/opportunity/8431566?gh_jid=8431566&utm_source=earlyapply) | Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States | Dec 01, 17:38 |
+| Robinhood | [Financial Analyst Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220&utm_source=earlyapply) | New York, NY | Dec 01, 17:30 |
+| Anthropic | [Staff Forward Deployed Engineer, Life Sciences](https://job-boards.greenhouse.io/anthropic/jobs/5495262008?utm_source=earlyapply) | San Francisco, CA / New York City, NY | Dec 01, 17:21 |
+| Airbnb | [Programs and Business Operations Lead](https://careers.airbnb.com/positions/8431393?gh_jid=8431393&utm_source=earlyapply) | San Francisco, United States | Dec 01, 17:19 |
+| Airbnb | [Programs and Business Operations Lead](https://careers.airbnb.com/positions/8431335?gh_jid=8431335&utm_source=earlyapply) | San Francisco, United States | Dec 01, 17:19 |
+| Airbnb | [Legal Intern, General Counsel](https://careers.airbnb.com/positions/8431597?gh_jid=8431597&utm_source=earlyapply) | United States | Dec 01, 17:12 |
+| Anthropic | [Partner Account Manager, DACH](https://job-boards.greenhouse.io/anthropic/jobs/5496899008?utm_source=earlyapply) | Munich, Germany | Dec 01, 17:09 |
+| Anthropic | [Google Cloud GTM Partnerships Lead](https://job-boards.greenhouse.io/anthropic/jobs/5496887008?utm_source=earlyapply) | Paris, France | Dec 01, 17:06 |
+| Anthropic | [Enterprise Account Executive, Financial Services, CEE](https://job-boards.greenhouse.io/anthropic/jobs/5497776008?utm_source=earlyapply) | Munich, Germany | Dec 01, 17:05 |
+| Anthropic | [Enterprise Account Executive, Pharma, Healthcare & Life Science](https://job-boards.greenhouse.io/anthropic/jobs/5497703008?utm_source=earlyapply) | Munich, Germany | Dec 01, 17:04 |
+| Toast | [Territory Account Executive, SMB - Wichita, KS](https://careers.toasttab.com/jobs?gh_jid=8433223&utm_source=earlyapply) | Wichita, KS | Dec 01, 17:04 |
+| Snowflake | [Senior Technical Account Manager](https://jobs.ashbyhq.com/snowflake/76c2b246-59ee-41c1-b55e-85650592cba3?utm_source=earlyapply) | GB-London | Dec 01, 17:00 |
+| OpenAI | [Account Director, Mid Market](https://jobs.ashbyhq.com/openai/1ca0d397-e17c-4cf5-83f0-89b51b942892?utm_source=earlyapply) | Munich, Germany | Dec 01, 16:57 |
+| MongoDB | [Compensation Program Manager](https://www.mongodb.com/careers/job/?gh_jid=8418031&utm_source=earlyapply) | Ireland | Dec 01, 16:56 |
+| Affirm | [Analytics Manager, Full Stack](https://job-boards.greenhouse.io/affirm/jobs/8039111003?utm_source=earlyapply) | Remote US; San Francisco, California, United States | Dec 01, 16:54 |
+| Elastic | [Senior Security Research Engineer, MLOps](https://jobs.elastic.co/jobs?gh_jid=8412102&gh_jid=8412102&utm_source=earlyapply) | United States | Dec 01, 16:53 |
+| Geotab | [Account Specialist](https://job-boards.greenhouse.io/geotab/jobs/5482274008?utm_source=earlyapply) | Atlanta, Georgia - USA; Detroit, Michigan - USA; Las Vegas, Nevada - USA | Dec 01, 16:53 |
+| Monzo | [Business Recruiter, 12-Month Fixed-Term Contract](https://job-boards.greenhouse.io/monzo/jobs/8433229?utm_source=earlyapply) | Dublin | Dec 01, 16:51 |
+| Geotab | [Account Specialist](https://job-boards.greenhouse.io/geotab/jobs/5482272008?utm_source=earlyapply) | Burnaby, British Columbia - Canada; Oakville, Ontario - Canada | Dec 01, 16:50 |
+| Anthropic | [Strategy & Operations Lead, Marketplace and Tech Partnerships](https://job-boards.greenhouse.io/anthropic/jobs/5497273008?utm_source=earlyapply) | San Francisco, CA / New York City, NY / Seattle, WA | Dec 01, 16:49 |
+| Anthropic | [Partnership Strategy & Operations, Reseller Partnerships](https://job-boards.greenhouse.io/anthropic/jobs/5497274008?utm_source=earlyapply) | New York City, NY | Dec 01, 16:49 |
+| Cloudflare | [Community Engineer, AI & Developer Experience](https://boards.greenhouse.io/cloudflare/jobs/8406907?gh_jid=8406907&utm_source=earlyapply) | Hybrid | Dec 01, 16:46 |
+| Okta | [Solution Architect, Revenue Strategy Planning (Anaplan)](https://www.okta.com/company/careers/opportunity/8431564?gh_jid=8431564&utm_source=earlyapply) | Chicago, Illinois, United States | Dec 01, 16:44 |
+| GitLab | [Senior Recruiter, Security](https://job-boards.greenhouse.io/gitlab/jobs/8957660002?utm_source=earlyapply) | Remote, United States | Dec 01, 16:39 |
+| GitLab | [Senior Recruiter, Product](https://job-boards.greenhouse.io/gitlab/jobs/8957653002?utm_source=earlyapply) | Remote, United States | Dec 01, 16:37 |
+| Zscaler | [Principal Sales Engineer - France](https://job-boards.greenhouse.io/zscaler/jobs/5301032007?utm_source=earlyapply) | Remote - France | Dec 01, 16:36 |
+| Cloudflare | [Senior Digital Native Named Account Executive (SoCal)](https://boards.greenhouse.io/cloudflare/jobs/8430174?gh_jid=8430174&utm_source=earlyapply) | Distributed | Dec 01, 16:36 |
+| GitLab | [SMB Account Executive, Growth](https://job-boards.greenhouse.io/gitlab/jobs/8962940002?utm_source=earlyapply) | Remote, Canada; Remote, United Kingdom | Dec 01, 16:35 |
+| Notion | [Head of Field Strategy & Operations](https://jobs.ashbyhq.com/notion/91f1c46f-c6f3-4b3d-877a-16067ac0487f?utm_source=earlyapply) | New York, New York | Dec 01, 16:33 |
+| Scale AI | [Senior Quality Software Engineer, Agentic Applications](https://job-boards.greenhouse.io/scaleai/jobs/4758377005?utm_source=earlyapply) | San Francisco, CA | Dec 01, 16:32 |
+| Snowflake | [Senior Quantitative User Researcher](https://jobs.ashbyhq.com/snowflake/506940e8-ae10-4ce2-815a-ab5823dcbb94?utm_source=earlyapply) | US-WA-Bellevue | Dec 01, 16:31 |
+| Toast | [Territory Account Executive, Retail- Charlottesville](https://careers.toasttab.com/jobs?gh_jid=8433816&utm_source=earlyapply) | Charlottesville, VA | Dec 01, 16:29 |
+| Toast | [Territory Account Executive, Retail- Roanoke](https://careers.toasttab.com/jobs?gh_jid=8433664&utm_source=earlyapply) | Roanoke, VA | Dec 01, 16:29 |
+| Toast | [Engineering Manager- Team Suite](https://careers.toasttab.com/jobs?gh_jid=8405555&utm_source=earlyapply) | Dublin | Dec 01, 16:24 |
+| Airbnb | [Staff Software Engineer, Service Tools](https://careers.airbnb.com/positions/8431720?gh_jid=8431720&utm_source=earlyapply) | USA | Dec 01, 16:23 |
+| Roblox | [Product Support Manager, Game Safety](https://careers.roblox.com/jobs/8411872?gh_jid=8411872&utm_source=earlyapply) | San Mateo, CA, United States | Dec 01, 16:22 |
+| Anthropic | [Customer Marketing Manager, Enterprise Tech](https://job-boards.greenhouse.io/anthropic/jobs/5497271008?utm_source=earlyapply) | San Francisco, CA / New York City, NY | Dec 01, 16:22 |
+| OpenAI | [Head of Enablement Leads, AMER](https://jobs.ashbyhq.com/openai/4341f6dd-925a-43da-8c19-5195ef8b990c?utm_source=earlyapply) | San Francisco | Dec 01, 16:20 |
+| Okta | [Manager, Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8432323?gh_jid=8432323&utm_source=earlyapply) | Bengaluru | Dec 01, 16:17 |
+| Okta | [Customer Support Strategy & Operations Analyst](https://www.okta.com/company/careers/opportunity/8431562?gh_jid=8431562&utm_source=earlyapply) | Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States | Dec 01, 16:14 |
+| MongoDB | [Senior Product Manager, Atlas Agent Engine](https://www.mongodb.com/careers/job/?gh_jid=8406987&utm_source=earlyapply) | Ontario; Quebec; Toronto | Dec 01, 16:08 |
+| Faire | [Staff Detection and Response Engineer](https://boards.greenhouse.io/faire/jobs/8967003002?gh_jid=8967003002&utm_source=earlyapply) | San Francisco, CA | Dec 01, 16:08 |
+| Plaid | [Integrations Operations Engineer](https://jobs.ashbyhq.com/plaid/7afacfa6-14ac-4c37-ab68-461accd29d07?utm_source=earlyapply) | San Francisco HQ | Dec 01, 16:02 |
+| Cohere | [Talent Partner, G&A](https://jobs.ashbyhq.com/cohere/93897f8b-af7f-4814-ad72-1e3fb6751e14?utm_source=earlyapply) | United States | Dec 01, 15:53 |
+| Okta | [Staff Software Engineer](https://www.okta.com/company/careers/opportunity/8402072?gh_jid=8402072&utm_source=earlyapply) | Toronto, ON, Canada | Dec 01, 15:51 |
+| Databricks | [Sr. Technical Program Manager, FDE](https://databricks.com/company/careers/open-positions/job?gh_jid=8950952002&utm_source=earlyapply) | USCA | Dec 01, 15:50 |
+| ElevenLabs | [Partner Manager - Public Sector Partnerships](https://jobs.ashbyhq.com/ElevenLabs/09936411-899b-466d-aae7-54f6873caea0?utm_source=earlyapply) | Remote | Dec 01, 15:25 |
+| ElevenLabs | [Hyperscaler & Systems Integrator Partner Manager (North America)](https://jobs.ashbyhq.com/ElevenLabs/27e92957-374f-409a-b787-166b10e0f042?utm_source=earlyapply) | Remote | Dec 01, 15:24 |
+| Cohere | [Payroll Analyst](https://jobs.ashbyhq.com/cohere/e0c52579-05a3-4a54-b960-258cf67eb81e?utm_source=earlyapply) | United States | Dec 01, 15:20 |
+| N26 | [Compliance and Prevention Associate (Complaints Management) (Fluent German)](https://n26.com/en-eu/careers/positions/8433551?gh_jid=8433551&utm_source=earlyapply) | Madrid | Dec 01, 15:12 |
+| Cohere | [Business Operations Lead](https://jobs.ashbyhq.com/cohere/a3a69960-3c85-4b11-b9b7-d4056d406c2e?utm_source=earlyapply) | New York | Dec 01, 15:04 |
+| D2L | [Senior Solutions Consultant - Philippines](https://www.d2l.com/careers/jobs/?job_id=8430744&gh_jid=8430744&utm_source=earlyapply) | Philippines | Dec 01, 15:01 |
+| Toast | [Bilingual Strategic Cuisines Account Executive (Vietnamese) - PacNW](https://careers.toasttab.com/jobs?gh_jid=8433516&utm_source=earlyapply) | Seattle, WA | Dec 01, 15:01 |
+| Toast | [Bilingual Strategic Cuisines Account Executive (Spanish) - Tri-Valley, CA](https://careers.toasttab.com/jobs?gh_jid=8433510&utm_source=earlyapply) | Livermore, CA | Dec 01, 14:58 |
+| Stripe | [Staff Product Manager, Experimental Projects](https://stripe.com/jobs/search?gh_jid=8422270&utm_source=earlyapply) | San Francisco, New York, Seattle, US - Remote | Dec 01, 14:58 |
+| Toast | [Bilingual Strategic Cuisines Account Executive (Thai) - Central US](https://careers.toasttab.com/jobs?gh_jid=8433506&utm_source=earlyapply) | Chicago, IL | Dec 01, 14:57 |
+| Datadog | [Customer Success Associate LATAM (Portuguese-Speaking)](https://careers.datadoghq.com/detail/8416577/?gh_jid=8416577&utm_source=earlyapply) | Sao Paulo, Brazil | Dec 01, 14:22 |
+| Snowflake | [Senior Manager, Deal Desk EMEA](https://jobs.ashbyhq.com/snowflake/e722d250-b28e-42df-9187-6c5a4943bd7d?utm_source=earlyapply) | NL-Amsterdam | Dec 01, 14:04 |
+| Zscaler | [Account Executive, Commercial - Tampa](https://job-boards.greenhouse.io/zscaler/jobs/5312523007?utm_source=earlyapply) | Remote - Florida, USA | Dec 01, 13:47 |
+| Snowflake | [Solution Engineer - Expansion](https://jobs.ashbyhq.com/snowflake/f27b3309-ec2c-4d94-bdcf-f01b12062850?utm_source=earlyapply) | FR-Paris | Dec 01, 13:44 |
+| Snowflake | [Senior Solution Engineer (Expansion)](https://jobs.ashbyhq.com/snowflake/c4821b56-2594-47d8-b271-4903edc9e34b?utm_source=earlyapply) | FR-Paris | Dec 01, 13:43 |
+| Zscaler | [Sales Account Executive Enterprise- Expansion](https://job-boards.greenhouse.io/zscaler/jobs/5301028007?utm_source=earlyapply) | Remote - Germany | Dec 01, 13:43 |
+| Airbnb | [Operations Manager](https://careers.airbnb.com/positions/8432986?gh_jid=8432986&utm_source=earlyapply) | Luxembourg | Dec 01, 13:30 |
+| Databricks | [Senior Engagement Manager, Forward Deployed Engineering](https://databricks.com/company/careers/open-positions/job?gh_jid=8910866002&utm_source=earlyapply) | Amsterdam, Netherlands | Dec 01, 13:27 |
+| Okta | [Staff Software Engineer](https://www.okta.com/company/careers/opportunity/8359934?gh_jid=8359934&utm_source=earlyapply) | Bellevue, WA, United States | Dec 01, 12:47 |
+| MongoDB | [Director, Identity & Access Management Engineering](https://www.mongodb.com/careers/job/?gh_jid=8394208&utm_source=earlyapply) | Dublin | Dec 01, 12:01 |
+| Twilio | [Senior Manager, Software Engineering (L5)](https://job-boards.greenhouse.io/twilio/jobs/8406767?utm_source=earlyapply) | Bengaluru, India | Dec 01, 12:01 |
 
 ## How this list is made
 

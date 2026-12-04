@@ -4,6 +4,12 @@ Updated **Dec 03, 2026, 15:35 UTC**. 233 roles that 63 companies first published
 
 These come straight from each company's public board, often before the role shows up on LinkedIn or Indeed. The list refreshes every day. Star the repo to keep it handy.
 
+**How it works**
+
+1. `build.py` reads the public job board APIs (Greenhouse, Lever, Ashby) of the companies listed in `companies.json`.
+2. It keeps roles first published in the last 24 hours and rewrites this README.
+3. A GitHub Actions workflow (`.github/workflows/update.yml`) runs it daily at 13:00 UTC and commits the result.
+
 Want it filtered to your role, level and where you can work? **[Join the Earlyapply waitlist](https://rizgarozan.github.io/waitlists/earlyapply/?r=github)**. Earlyapply never applies for you.
 
 ## Entry-level, new grad and internships (0)

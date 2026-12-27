@@ -1,6 +1,6 @@
 # Jobs opened in the last 24 hours
 
-Updated **Dec 26, 2026, 17:54 UTC**. 2 roles that 63 companies first published on their own job boards (Greenhouse, Lever, Ashby) in the 24 hours before this update. Newest first.
+Updated **Dec 27, 2026, 18:20 UTC**. 7 roles that 63 companies first published on their own job boards (Greenhouse, Lever, Ashby) in the 24 hours before this update. Newest first.
 
 These come straight from each company's public board, often before the role shows up on LinkedIn or Indeed. The list refreshes every day. Star the repo to keep it handy.
 
@@ -12,12 +12,17 @@ Picked by job title, so some roles land in the wrong place.
 
 None in the last 24 hours.
 
-## All roles (2)
+## All roles (7)
 
 | Company | Role | Location | Opened (UTC) |
 |---|---|---|---|
-| Anthropic | [Commercial Counsel, Japan](https://job-boards.greenhouse.io/anthropic/jobs/5519906008?utm_source=earlyapply) | Tokyo, Japan | Dec 26, 17:04 |
-| Anthropic | [Legal Program Manager, AI Model Development](https://job-boards.greenhouse.io/anthropic/jobs/5516474008?utm_source=earlyapply) | San Francisco, CA / New York City, NY | Dec 26, 15:59 |
+| Scale AI | [Strategic Projects Lead, Superintelligence](https://job-boards.greenhouse.io/scaleai/jobs/4767068005?utm_source=earlyapply) | San Francisco, CA; New York, NY | Dec 27, 03:50 |
+| Scale AI | [Strategic Projects Lead, Scientific Superintelligence](https://job-boards.greenhouse.io/scaleai/jobs/4767074005?utm_source=earlyapply) | San Francisco, CA; New York, NY | Dec 27, 03:50 |
+| Scale AI | [Strategic Projects Lead, Legal Superintelligence](https://job-boards.greenhouse.io/scaleai/jobs/4767070005?utm_source=earlyapply) | San Francisco, CA; New York, NY | Dec 27, 03:49 |
+| Scale AI | [Strategic Projects Lead, Finance Superintelligence](https://job-boards.greenhouse.io/scaleai/jobs/4767072005?utm_source=earlyapply) | San Francisco, CA; New York, NY | Dec 27, 03:48 |
+| Scale AI | [Strategic Projects Lead, Engineering / Design / Architecture Superintelligence](https://job-boards.greenhouse.io/scaleai/jobs/4767076005?utm_source=earlyapply) | San Francisco, CA; New York, NY | Dec 27, 03:48 |
+| Perplexity | [AI Insights Lead](https://jobs.ashbyhq.com/Perplexity/e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2?utm_source=earlyapply) | San Francisco | Dec 26, 23:09 |
+| Anthropic | [Compute & Infrastructure Counsel, Hardware](https://job-boards.greenhouse.io/anthropic/jobs/5519901008?utm_source=earlyapply) | San Francisco, CA / New York City, NY; Seattle, WA | Dec 26, 21:01 |
 
 ## How this list is made
 

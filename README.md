@@ -1,6 +1,6 @@
 # Jobs opened in the last 24 hours
 
-Updated **Jan 01, 2027, 20:39 UTC**. 3 roles that 63 companies first published on their own job boards (Greenhouse, Lever, Ashby) in the 24 hours before this update. Newest first.
+Updated **Jan 02, 2027, 18:50 UTC**. 3 roles that 63 companies first published on their own job boards (Greenhouse, Lever, Ashby) in the 24 hours before this update. Newest first.
 
 These come straight from each company's public board, often before the role shows up on LinkedIn or Indeed. The list refreshes every day. Star the repo to keep it handy.
 
@@ -16,9 +16,9 @@ None in the last 24 hours.
 
 | Company | Role | Location | Opened (UTC) |
 |---|---|---|---|
-| Pinterest | [Sr. Client Partner, Mid-Market](https://www.pinterestcareers.com/jobs/?gh_jid=8510423&utm_source=earlyapply) | Sydney, AU | Jan 01, 16:39 |
-| Geotab | [Senior Customer Delivery Manager](https://job-boards.greenhouse.io/geotab/jobs/5500250008?utm_source=earlyapply) | Mexico City, Mexico - Mexico | Dec 31, 21:17 |
-| Dropbox | [Infrastructure Software Engineer, Fleet Automation](https://jobs.dropbox.com/listing/8522670?gh_jid=8522670&utm_source=earlyapply) | Remote - US: Select locations | Dec 31, 20:51 |
+| Datadog | [Commercial Account Executive - CEE](https://careers.datadoghq.com/detail/8501101/?gh_jid=8501101&utm_source=earlyapply) | Amsterdam, The Netherlands | Jan 02, 12:47 |
+| N26 | [Senior Product Manager - Screening & Alerts Platform](https://n26.com/en-eu/careers/positions/8523740?gh_jid=8523740&utm_source=earlyapply) | Barcelona | Jan 01, 21:16 |
+| N26 | [Senior Product Manager - Screening & Alerts Platform](https://n26.com/en-eu/careers/positions/8500440?gh_jid=8500440&utm_source=earlyapply) | Berlin | Jan 01, 21:15 |
 
 ## How this list is made
 
